@@ -1,0 +1,2040 @@
+1
+00:00:00,000 --> 00:00:00,231
+Olá!
+
+2
+00:00:00,231 --> 00:00:04,685
+Seja muito bem-vindo a esta aula sobre a Lei do Pix Pensão, a Lei quinze mil,
+
+3
+00:00:04,685 --> 00:00:08,040
+quatrocentos e setenta e nove, de dois mil e vinte e seis,
+
+4
+00:00:08,040 --> 00:00:12,378
+que criou o artigo quinhentos e vinte e nove A do Código de Processo Civil.
+
+5
+00:00:12,878 --> 00:00:17,848
+A aula é baseada no artigo do desembargador Eduardo Cambi, publicado pelo i bê dê fam.
+
+6
+00:00:17,848 --> 00:00:22,299
+Vamos entender o problema que a lei resolve, como ela funciona passo a passo,
+
+7
+00:00:22,299 --> 00:00:25,478
+ver exemplos práticos, aprender macetes para memorizar,
+
+8
+00:00:25,478 --> 00:00:28,599
+e no final você vai testar o que aprendeu com um quiz.
+
+9
+00:00:29,099 --> 00:00:30,411
+Este é o nosso roteiro.
+
+10
+00:00:30,811 --> 00:00:31,993
+Primeiro, o problema:
+
+11
+00:00:31,993 --> 00:00:34,131
+por que a pensão atrasada é tão grave.
+
+12
+00:00:34,581 --> 00:00:36,370
+Depois, como funcionava antes:
+
+13
+00:00:36,370 --> 00:00:38,517
+prisão, penhora e desconto em folha.
+
+14
+00:00:38,967 --> 00:00:40,739
+Em seguida, o coração da aula:
+
+15
+00:00:40,739 --> 00:00:44,993
+o artigo quinhentos e vinte e nove A, a transferência automática mensal.
+
+16
+00:00:45,443 --> 00:00:47,869
+O que acontece se não houver saldo na conta.
+
+17
+00:00:48,319 --> 00:00:51,930
+A vacatio legis, a perspectiva de gênero e as críticas à lei.
+
+18
+00:00:52,380 --> 00:00:55,956
+E, por fim, uma revisão com todos os macetes e um quiz.
+
+19
+00:00:56,406 --> 00:00:58,066
+Vamos começar pelo problema.
+
+20
+00:00:58,066 --> 00:00:59,964
+O autor faz uma afirmação forte:
+
+21
+00:00:59,964 --> 00:01:03,700
+a inadimplência alimentar não é uma falha ocasional da justiça.
+
+22
+00:01:03,700 --> 00:01:06,962
+É uma forma persistente de negar direitos fundamentais.
+
+23
+00:01:07,362 --> 00:01:12,934
+Quando a pensão não é paga, falta comida, falta remédio, transporte, escola, moradia.
+
+24
+00:01:12,934 --> 00:01:14,376
+Falta previsibilidade.
+
+25
+00:01:14,826 --> 00:01:18,792
+Por isso, a mora alimentar não atinge apenas o patrimônio de quem recebe.
+
+26
+00:01:18,792 --> 00:01:22,432
+Ela atinge a dignidade de quem depende daquele dinheiro para viver.
+
+27
+00:01:22,882 --> 00:01:25,041
+E repare quem costuma ser o credor:
+
+28
+00:01:25,041 --> 00:01:28,559
+na maioria das vezes, uma criança, representada pela mãe.
+
+29
+00:01:29,009 --> 00:01:33,575
+Até agora, era essa mãe quem carregava sozinha o peso de correr atrás do pagamento
+
+30
+00:01:33,575 --> 00:01:34,077
+todo mês.
+
+31
+00:01:34,077 --> 00:01:35,357
+A nova lei muda o eixo:
+
+32
+00:01:35,357 --> 00:01:37,195
+o próprio sistema passa a cobrar.
+
+33
+00:01:37,645 --> 00:01:39,827
+Os números mostram o tamanho disso.
+
+34
+00:01:39,827 --> 00:01:42,383
+Atenção, porque eles podem cair em prova.
+
+35
+00:01:42,783 --> 00:01:47,517
+Mais de um milhão e meio de ações relacionadas a alimentos em dois mil e vinte e um,
+
+36
+00:01:47,517 --> 00:01:50,617
+segundo o relatório Justiça em Números, do cê ene jota.
+
+37
+00:01:50,617 --> 00:01:53,547
+Um dos assuntos mais demandados da Justiça Estadual.
+
+38
+00:01:53,997 --> 00:01:58,180
+Mais de mil e oitocentas pessoas cumprindo mandado de prisão civil por pensão
+
+39
+00:01:58,180 --> 00:02:01,439
+alimentícia, segundo o Banco Nacional de Mandados de Prisão.
+
+40
+00:02:01,889 --> 00:02:04,949
+Cerca de onze milhões e trezentas mil mães solo no Brasil,
+
+41
+00:02:04,949 --> 00:02:09,645
+com rendimentos aproximadamente quarenta por cento menores do que os de pais com cônjuge.
+
+42
+00:02:10,095 --> 00:02:14,913
+E sessenta e nove vírgula nove por cento das pessoas que fazem trabalho doméstico e
+
+43
+00:02:14,913 --> 00:02:18,281
+de cuidado remunerado são mulheres negras, segundo o Ipéa.
+
+44
+00:02:18,281 --> 00:02:21,880
+Do total, noventa e três vírgula nove por cento eram mulheres.
+
+45
+00:02:22,330 --> 00:02:22,989
+Um detalhe:
+
+46
+00:02:22,989 --> 00:02:25,027
+a própria lei, no artigo terceiro,
+
+47
+00:02:25,027 --> 00:02:29,222
+manda o cê ene jota coletar e divulgar estatísticas sobre essas ações,
+
+48
+00:02:29,222 --> 00:02:33,058
+de forma anônima e respeitando a Lei Geral de Proteção de Dados.
+
+49
+00:02:33,558 --> 00:02:36,423
+Por que o crédito alimentar tem proteção reforçada?
+
+50
+00:02:36,423 --> 00:02:38,726
+Porque ele está ancorado na Constituição.
+
+51
+00:02:39,126 --> 00:02:40,973
+Artigo duzentos e vinte e nove:
+
+52
+00:02:40,973 --> 00:02:44,907
+os pais têm o dever de assistir, criar e educar os filhos menores.
+
+53
+00:02:44,907 --> 00:02:48,067
+É o fundamento constitucional da obrigação alimentar.
+
+54
+00:02:48,517 --> 00:02:51,367
+Artigo duzentos e vinte e seis, parágrafo sétimo:
+
+55
+00:02:51,367 --> 00:02:53,753
+o princípio da parentalidade responsável.
+
+56
+00:02:54,203 --> 00:02:56,224
+Artigo duzentos e vinte e sete:
+
+57
+00:02:56,224 --> 00:03:00,658
+família, sociedade e Estado devem garantir, com prioridade absoluta,
+
+58
+00:03:00,658 --> 00:03:03,200
+os direitos de crianças e adolescentes.
+
+59
+00:03:03,650 --> 00:03:04,477
+Artigo sexto:
+
+60
+00:03:04,477 --> 00:03:07,401
+a alimentação é um direito social fundamental.
+
+61
+00:03:07,851 --> 00:03:12,184
+E o artigo quinto, inciso sessenta e sete, admite, de forma excepcional,
+
+62
+00:03:12,184 --> 00:03:16,036
+a prisão civil por dívida de alimentos voluntária e inescusável.
+
+63
+00:03:16,486 --> 00:03:17,453
+Primeiro macete:
+
+64
+00:03:17,453 --> 00:03:20,595
+a família na Constituição mora nos duzentos e vinte.
+
+65
+00:03:20,595 --> 00:03:22,650
+O duzentos e vinte e seis planeja:
+
+66
+00:03:22,650 --> 00:03:24,463
+é a parentalidade responsável.
+
+67
+00:03:24,913 --> 00:03:26,999
+O duzentos e vinte e sete prioriza:
+
+68
+00:03:26,999 --> 00:03:29,859
+prioridade absoluta da criança e do adolescente.
+
+69
+00:03:30,309 --> 00:03:32,390
+E o duzentos e vinte e nove cria:
+
+70
+00:03:32,390 --> 00:03:35,228
+o dever dos pais de assistir, criar e educar.
+
+71
+00:03:35,228 --> 00:03:36,742
+Planeja, prioriza, cria.
+
+72
+00:03:37,192 --> 00:03:41,538
+Para o autor, a inadimplência alimentar tem cinco dimensões.
+
+73
+00:03:41,538 --> 00:03:43,422
+Para lembrar, use a frase:
+
+74
+00:03:43,422 --> 00:03:45,884
+Cada Sem-pensão É Injustiça Grave.
+
+75
+00:03:45,884 --> 00:03:47,261
+Cê, ésse, é, í, gê.
+
+76
+00:03:47,661 --> 00:03:48,925
+Cê de constitucional:
+
+77
+00:03:48,925 --> 00:03:50,610
+viola direitos fundamentais.
+
+78
+00:03:51,060 --> 00:03:51,925
+Ésse de social:
+
+79
+00:03:51,925 --> 00:03:55,042
+transfere custos para famílias que já são vulneráveis.
+
+80
+00:03:55,492 --> 00:03:56,322
+É de econômica:
+
+81
+00:03:56,322 --> 00:04:00,031
+desloca o custo do cuidado para quem tem menos renda e menos tempo.
+
+82
+00:04:00,481 --> 00:04:01,891
+Í de intergeracional:
+
+83
+00:04:01,891 --> 00:04:04,777
+afeta a infância, a escolaridade e a saúde.
+
+84
+00:04:05,227 --> 00:04:06,080
+E gê de gênero:
+
+85
+00:04:06,080 --> 00:04:10,627
+na maioria das famílias, a inadimplência do pai recai sobre a mulher responsável
+
+86
+00:04:10,627 --> 00:04:11,763
+pelo cuidado diário.
+
+87
+00:04:12,213 --> 00:04:14,486
+Aqui entra um ponto central do artigo:
+
+88
+00:04:14,486 --> 00:04:15,801
+a economia do cuidado.
+
+89
+00:04:16,201 --> 00:04:19,035
+Nos autos, a dívida alimentar é só um número.
+
+90
+00:04:19,035 --> 00:04:21,680
+Fora do processo, ela vira trabalho extra:
+
+91
+00:04:21,680 --> 00:04:26,341
+alguém compra fiado, adia consulta, falta ao trabalho, pede ajuda, adoece.
+
+92
+00:04:26,341 --> 00:04:28,986
+E esse alguém, quase sempre, é uma mulher.
+
+93
+00:04:29,436 --> 00:04:31,173
+Nem todo atraso é violência.
+
+94
+00:04:31,173 --> 00:04:33,220
+Existe desemprego, doença, crise.
+
+95
+00:04:33,220 --> 00:04:36,136
+Mas muitas vezes o não pagamento é estratégico:
+
+96
+00:04:36,136 --> 00:04:41,595
+um instrumento de controle, retaliação e punição contra a mulher que terminou a relação.
+
+97
+00:04:42,045 --> 00:04:45,292
+A Lei Maria da Penha reconhece a violência patrimonial,
+
+98
+00:04:45,292 --> 00:04:49,189
+como a retenção de recursos econômicos, e a violência psicológica,
+
+99
+00:04:49,189 --> 00:04:50,901
+como chantagem e manipulação.
+
+100
+00:04:50,901 --> 00:04:55,270
+Deixar de pagar para obrigar a mulher a ceder ou reatar se aproxima disso.
+
+101
+00:04:55,720 --> 00:04:57,440
+E existe a violência vicária:
+
+102
+00:04:57,440 --> 00:05:00,109
+o filho é usado como meio para atingir a mãe.
+
+103
+00:05:00,109 --> 00:05:01,236
+A mensagem é clara:
+
+104
+00:05:01,236 --> 00:05:02,838
+o rompimento terá um custo.
+
+105
+00:05:03,288 --> 00:05:07,828
+Agora, vamos ver o que o Código de Processo Civil já oferecia antes da nova lei.
+
+106
+00:05:08,228 --> 00:05:10,308
+O artigo quinhentos e vinte e oito:
+
+107
+00:05:10,308 --> 00:05:11,676
+o rito da prisão civil.
+
+108
+00:05:12,126 --> 00:05:14,032
+O artigo quinhentos e vinte e nove:
+
+109
+00:05:14,032 --> 00:05:15,829
+o desconto em folha de pagamento.
+
+110
+00:05:16,279 --> 00:05:18,311
+O artigo quinhentos e vinte e três:
+
+111
+00:05:18,311 --> 00:05:20,401
+a execução patrimonial, com penhora.
+
+112
+00:05:20,851 --> 00:05:24,496
+O protesto do pronunciamento judicial, que reforça a pressão indireta.
+
+113
+00:05:24,946 --> 00:05:30,081
+E o ésse tê jota admite combinar técnicas executivas, desde que sem prejuízo ao devedor,
+
+114
+00:05:30,081 --> 00:05:33,932
+respeitando o devido processo legal e evitando tumulto processual.
+
+115
+00:05:34,382 --> 00:05:38,144
+O problema é que o desconto em folha só funciona quando existe folha.
+
+116
+00:05:38,544 --> 00:05:41,081
+Ele é eficaz para quem tem carteira assinada,
+
+117
+00:05:41,081 --> 00:05:44,407
+é servidor público ou tem remuneração fácil de identificar.
+
+118
+00:05:44,857 --> 00:05:49,567
+Mas não alcança bem o autônomo, o informal, quem recebe por aplicativo,
+
+119
+00:05:49,567 --> 00:05:52,750
+o profissional liberal, o empresário individual,
+
+120
+00:05:52,750 --> 00:05:58,256
+quem espalha dinheiro em contas digitais e em vários bancos, ou quem usa terceiros.
+
+121
+00:05:58,256 --> 00:06:04,159
+Para esses casos, a execução virava um trabalho artesanal e cansativo, repetido todo mês.
+
+122
+00:06:04,159 --> 00:06:05,287
+A criança espera.
+
+123
+00:06:05,287 --> 00:06:06,215
+A mãe insiste.
+
+124
+00:06:06,215 --> 00:06:07,874
+O Judiciário repete atos.
+
+125
+00:06:08,324 --> 00:06:11,034
+Macete para não confundir os artigos vizinhos:
+
+126
+00:06:11,034 --> 00:06:12,979
+quinhentos e vinte e oito prende.
+
+127
+00:06:13,429 --> 00:06:15,798
+Quinhentos e vinte e nove desconta em folha.
+
+128
+00:06:16,248 --> 00:06:18,104
+E quinhentos e vinte e nove A:
+
+129
+00:06:18,104 --> 00:06:19,342
+o A é de Automático.
+
+130
+00:06:19,342 --> 00:06:22,437
+É a transferência automática mensal, o Pix Pensão.
+
+131
+00:06:22,887 --> 00:06:25,701
+Guarde também o oitocentos e cinquenta e quatro:
+
+132
+00:06:25,701 --> 00:06:29,980
+é o regime da indisponibilidade de ativos financeiros, o famoso bloqueio,
+
+133
+00:06:29,980 --> 00:06:32,384
+que o novo artigo usa quando falta saldo.
+
+134
+00:06:32,834 --> 00:06:34,440
+Chegamos ao coração da aula.
+
+135
+00:06:34,440 --> 00:06:37,193
+A Lei quinze mil, quatrocentos e setenta e nove,
+
+136
+00:06:37,193 --> 00:06:40,176
+de vinte e nove de julho de dois mil e vinte e seis,
+
+137
+00:06:40,176 --> 00:06:43,331
+inseriu no Código o artigo quinhentos e vinte e nove A.
+
+138
+00:06:43,731 --> 00:06:47,121
+Quem pede é o exequente, ou seja, o credor dos alimentos.
+
+139
+00:06:47,571 --> 00:06:47,968
+Quando:
+
+140
+00:06:47,968 --> 00:06:50,462
+em qualquer fase do cumprimento de sentença.
+
+141
+00:06:50,912 --> 00:06:51,278
+O quê:
+
+142
+00:06:51,278 --> 00:06:55,730
+a transferência automática, mês a mês, do valor da prestação alimentícia.
+
+143
+00:06:56,180 --> 00:06:56,699
+Para onde:
+
+144
+00:06:56,699 --> 00:07:00,905
+para a conta do próprio credor ou do seu representante legal, por exemplo, a mãe.
+
+145
+00:07:01,355 --> 00:07:05,895
+E o executado, o devedor, pode informar uma conta preferencial para o débito.
+
+146
+00:07:06,345 --> 00:07:06,910
+Resumindo:
+
+147
+00:07:06,910 --> 00:07:10,640
+a ordem judicial passa a dialogar direto com o sistema financeiro.
+
+148
+00:07:10,640 --> 00:07:14,427
+O pagamento deixa de depender da colaboração espontânea do devedor.
+
+149
+00:07:14,877 --> 00:07:17,931
+A lei diz o que a decisão judicial deve conter.
+
+150
+00:07:17,931 --> 00:07:19,166
+São oito elementos.
+
+151
+00:07:19,166 --> 00:07:20,985
+Para memorizar, use a frase:
+
+152
+00:07:20,985 --> 00:07:22,480
+Isso Vale Todo Cuidado:
+
+153
+00:07:22,480 --> 00:07:24,365
+A Justiça Protege o Sustento.
+
+154
+00:07:24,765 --> 00:07:26,069
+Í de identificação:
+
+155
+00:07:26,069 --> 00:07:27,853
+os dados de identificação.
+
+156
+00:07:28,303 --> 00:07:29,417
+Vê de valor mensal.
+
+157
+00:07:29,867 --> 00:07:31,249
+Tê de tempo de duração.
+
+158
+00:07:31,699 --> 00:07:32,483
+Cê de contas:
+
+159
+00:07:32,483 --> 00:07:34,474
+a conta de débito e a de crédito.
+
+160
+00:07:34,924 --> 00:07:35,876
+A de atualização:
+
+161
+00:07:35,876 --> 00:07:37,501
+a forma de atualizar o valor.
+
+162
+00:07:37,951 --> 00:07:38,845
+Jota de juros.
+
+163
+00:07:39,295 --> 00:07:42,360
+Pê de periodicidade das informações que o banco vai prestar.
+
+164
+00:07:42,810 --> 00:07:44,498
+E ésse de saldo insuficiente:
+
+165
+00:07:44,498 --> 00:07:47,814
+quais providências tomar se não houver dinheiro na conta.
+
+166
+00:07:48,264 --> 00:07:49,913
+Vamos a um exemplo para fixar.
+
+167
+00:07:50,313 --> 00:07:51,593
+Pedro tem oito anos.
+
+168
+00:07:51,593 --> 00:07:56,328
+A pensão dele foi fixada em oitocentos reais, a ser paga pelo pai, Carlos.
+
+169
+00:07:56,778 --> 00:07:58,667
+Carlos é motorista de aplicativo.
+
+170
+00:07:58,667 --> 00:08:02,387
+Não tem carteira assinada, então não existe folha para descontar.
+
+171
+00:08:02,837 --> 00:08:03,666
+Antes da lei:
+
+172
+00:08:03,666 --> 00:08:09,211
+Carlos atrasa, Ana cobra, entra com execução, espera, e no mês seguinte tudo se repete.
+
+173
+00:08:09,661 --> 00:08:10,009
+Agora:
+
+174
+00:08:10,009 --> 00:08:12,157
+Ana pede, no cumprimento de sentença,
+
+175
+00:08:12,157 --> 00:08:15,930
+a transferência automática do artigo quinhentos e vinte e nove A.
+
+176
+00:08:16,380 --> 00:08:18,574
+O juiz fixa, por exemplo, o dia dez.
+
+177
+00:08:18,574 --> 00:08:23,692
+Todo dia dez, os oitocentos reais saem automaticamente da conta indicada de Carlos e
+
+178
+00:08:23,692 --> 00:08:26,738
+caem na conta de Ana, como representante de Pedro.
+
+179
+00:08:27,188 --> 00:08:32,290
+E o banco informa periodicamente ao processo os valores, as datas e eventuais juros.
+
+180
+00:08:32,290 --> 00:08:34,780
+Essas informações são juntadas aos autos.
+
+181
+00:08:34,780 --> 00:08:37,999
+Ana não precisa mais provar todo mês que não recebeu.
+
+182
+00:08:38,449 --> 00:08:40,647
+Agora, a pergunta mais importante:
+
+183
+00:08:40,647 --> 00:08:43,491
+e se, no dia marcado, a conta estiver vazia?
+
+184
+00:08:43,491 --> 00:08:45,301
+A lei traz um passo a passo.
+
+185
+00:08:45,701 --> 00:08:46,213
+Primeiro:
+
+186
+00:08:46,213 --> 00:08:50,368
+o banco comunica a autoridade supervisora do sistema financeiro nacional.
+
+187
+00:08:50,818 --> 00:08:51,756
+Segundo, a trava:
+
+188
+00:08:51,756 --> 00:08:55,398
+essa autoridade torna indisponíveis ativos financeiros do devedor,
+
+189
+00:08:55,398 --> 00:08:58,875
+mas só até o limite do valor atualizado da prestação em atraso.
+
+190
+00:08:59,325 --> 00:09:00,334
+Terceiro, a fala:
+
+191
+00:09:00,334 --> 00:09:03,717
+segue o regime do artigo oitocentos e cinquenta e quatro,
+
+192
+00:09:03,717 --> 00:09:05,676
+e o executado pode se manifestar.
+
+193
+00:09:06,126 --> 00:09:07,149
+Quarto, a penhora:
+
+194
+00:09:07,149 --> 00:09:10,614
+se a manifestação for rejeitada, ou se ele não se manifestar,
+
+195
+00:09:10,614 --> 00:09:13,057
+a indisponibilidade se converte em penhora.
+
+196
+00:09:13,507 --> 00:09:13,896
+Quinto:
+
+197
+00:09:13,896 --> 00:09:17,675
+a juíza ou o juiz determina a transferência em vinte e quatro horas.
+
+198
+00:09:18,125 --> 00:09:19,994
+E se os bens forem insuficientes,
+
+199
+00:09:19,994 --> 00:09:24,129
+o exequente é ouvido e pode seguir pelo artigo quinhentos e vinte e oito,
+
+200
+00:09:24,129 --> 00:09:25,149
+o da prisão civil.
+
+201
+00:09:25,599 --> 00:09:26,959
+Macete da sequência:
+
+202
+00:09:26,959 --> 00:09:29,135
+Trava, Fala, Penhora, Transfere.
+
+203
+00:09:29,135 --> 00:09:29,543
+Trava:
+
+204
+00:09:29,543 --> 00:09:32,195
+o bloqueio, limitado ao valor atrasado.
+
+205
+00:09:32,645 --> 00:09:32,965
+Fala:
+
+206
+00:09:32,965 --> 00:09:34,502
+o devedor tem a palavra.
+
+207
+00:09:34,952 --> 00:09:35,394
+Penhora:
+
+208
+00:09:35,394 --> 00:09:37,379
+se a defesa não convence ou não vem.
+
+209
+00:09:37,829 --> 00:09:38,491
+Transfere:
+
+210
+00:09:38,491 --> 00:09:40,081
+em vinte e quatro horas.
+
+211
+00:09:40,531 --> 00:09:42,933
+E se não bastar, volta o velho conhecido:
+
+212
+00:09:42,933 --> 00:09:44,455
+quinhentos e vinte e oito.
+
+213
+00:09:44,905 --> 00:09:47,042
+Vamos ver o fluxo no exemplo de Carlos.
+
+214
+00:09:47,442 --> 00:09:50,498
+Em março, no dia dez, a conta de Carlos está zerada.
+
+215
+00:09:50,498 --> 00:09:53,144
+Ele passou a receber por outro banco digital.
+
+216
+00:09:53,594 --> 00:09:57,495
+O banco não consegue transferir e comunica a autoridade supervisora.
+
+217
+00:09:57,945 --> 00:10:03,208
+Ativos de Carlos em outra instituição ficam indisponíveis, só até oitocentos reais,
+
+218
+00:10:03,208 --> 00:10:03,906
+corrigidos.
+
+219
+00:10:03,906 --> 00:10:05,365
+Não pode bloquear tudo.
+
+220
+00:10:05,815 --> 00:10:10,017
+Carlos se manifesta e alega, sem provas, que aquele dinheiro é impenhorável.
+
+221
+00:10:10,467 --> 00:10:11,890
+A alegação é rejeitada.
+
+222
+00:10:11,890 --> 00:10:16,898
+O bloqueio vira penhora, e o juiz manda transferir em vinte e quatro horas para a
+
+223
+00:10:16,898 --> 00:10:17,702
+conta de Ana.
+
+224
+00:10:18,152 --> 00:10:20,010
+Outro ponto que a lei deixa claro:
+
+225
+00:10:20,010 --> 00:10:21,321
+o empresário individual.
+
+226
+00:10:21,721 --> 00:10:24,879
+João é empresário individual, dono de uma oficina mecânica.
+
+227
+00:10:25,329 --> 00:10:26,548
+Ele tenta argumentar:
+
+228
+00:10:26,548 --> 00:10:29,103
+o dinheiro da conta é da oficina, não é meu.
+
+229
+00:10:29,553 --> 00:10:30,448
+A lei responde:
+
+230
+00:10:30,448 --> 00:10:34,510
+os ativos financeiros do empresário individual podem ser alcançados,
+
+231
+00:10:34,960 --> 00:10:37,828
+mesmo que estejam afetados à atividade empresarial.
+
+232
+00:10:38,278 --> 00:10:40,147
+Mas com o mesmo limite de sempre:
+
+233
+00:10:40,147 --> 00:10:42,527
+o valor atualizado da prestação em atraso.
+
+234
+00:10:42,977 --> 00:10:45,666
+Uma ideia que o autor faz questão de destacar:
+
+235
+00:10:45,666 --> 00:10:48,062
+a lei automatiza, mas preserva garantias.
+
+236
+00:10:48,462 --> 00:10:51,792
+O executado pode se manifestar e o exequente é ouvido.
+
+237
+00:10:51,792 --> 00:10:52,840
+Há contraditório.
+
+238
+00:10:53,290 --> 00:10:57,448
+O Pix Pensão não substitui a prisão civil nem a penhora tradicional.
+
+239
+00:10:57,448 --> 00:10:58,609
+Ele se soma a elas.
+
+240
+00:10:59,059 --> 00:11:02,278
+É uma via menos dramática do que tirar a liberdade de alguém,
+
+241
+00:11:02,278 --> 00:11:04,388
+e mais estável do que a cobrança manual.
+
+242
+00:11:04,838 --> 00:11:09,900
+É uma medida patrimonial, direta e recorrente, que combina com a natureza da pensão:
+
+243
+00:11:09,900 --> 00:11:12,129
+uma obrigação que se renova todo mês.
+
+244
+00:11:12,579 --> 00:11:14,072
+Atenção a esta pegadinha.
+
+245
+00:11:14,072 --> 00:11:17,236
+Pix Pensão é um apelido popular, não um nome técnico.
+
+246
+00:11:17,686 --> 00:11:19,921
+A lei fala em transferência automática.
+
+247
+00:11:19,921 --> 00:11:23,818
+Ela não diz que a transferência será obrigatoriamente feita por Pix.
+
+248
+00:11:24,268 --> 00:11:28,853
+Na prática, a tendência é usar o Pix, porque é instantâneo e está em todo lugar.
+
+249
+00:11:29,303 --> 00:11:32,648
+Mas a forma tecnológica vai depender de regulamentação.
+
+250
+00:11:32,648 --> 00:11:33,195
+Na prova:
+
+251
+00:11:33,195 --> 00:11:35,748
+Pix é o apelido, não o método obrigatório.
+
+252
+00:11:36,198 --> 00:11:38,285
+A lei tem vacatio legis de um ano.
+
+253
+00:11:38,285 --> 00:11:40,372
+E isso não é um simples adiamento:
+
+254
+00:11:40,372 --> 00:11:42,643
+é uma condição de segurança jurídica.
+
+255
+00:11:43,043 --> 00:11:46,289
+É preciso integrar o Poder Judiciário, o Banco Central,
+
+256
+00:11:46,289 --> 00:11:49,475
+as instituições financeiras e os sistemas processuais.
+
+257
+00:11:49,925 --> 00:11:54,274
+Será preciso definir a arquitetura tecnológica, a segurança cibernética,
+
+258
+00:11:54,274 --> 00:11:57,656
+como identificar contas, como tratar saldo insuficiente,
+
+259
+00:11:57,656 --> 00:12:00,676
+como corrigir erros e manter registros auditáveis.
+
+260
+00:12:01,126 --> 00:12:02,945
+A proteção de dados está expressa:
+
+261
+00:12:02,945 --> 00:12:07,279
+a lei menciona a éle gê pê dê no novo parágrafo único do artigo cento e noventa e
+
+262
+00:12:07,279 --> 00:12:10,008
+seis do Código e no artigo terceiro da própria lei.
+
+263
+00:12:10,458 --> 00:12:14,233
+E será preciso capacitar magistrados, servidores, advogados,
+
+264
+00:12:14,233 --> 00:12:16,309
+defensorias e Ministério Público.
+
+265
+00:12:16,759 --> 00:12:20,188
+Sem regulamentação, capacitação e sistemas confiáveis,
+
+266
+00:12:20,188 --> 00:12:24,124
+a promessa da automação pode gerar desigualdade entre regiões,
+
+267
+00:12:24,124 --> 00:12:25,966
+insegurança e novos litígios.
+
+268
+00:12:26,416 --> 00:12:28,470
+Para o autor, este é o ponto decisivo.
+
+269
+00:12:28,470 --> 00:12:32,687
+A lei não vai dar seus melhores resultados se for aplicada como uma ferramenta
+
+270
+00:12:32,687 --> 00:12:34,742
+neutra dentro de um processo desigual.
+
+271
+00:12:35,142 --> 00:12:40,210
+Devido processo é contraditório, ampla defesa, motivação e segurança jurídica.
+
+272
+00:12:40,210 --> 00:12:45,278
+Mas também é acesso efetivo à justiça e igualdade de verdade, não só no papel.
+
+273
+00:12:45,728 --> 00:12:50,587
+A Resolução quatrocentos e noventa e dois, de dois mil e vinte e três, do cê ene jota,
+
+274
+00:12:50,587 --> 00:12:55,219
+tornou obrigatório o Protocolo para Julgamento com Perspectiva de Gênero em todo o
+
+275
+00:12:55,219 --> 00:12:55,841
+Judiciário.
+
+276
+00:12:56,291 --> 00:13:00,378
+E a Recomendação cento e sessenta e oito, de dois mil e vinte e seis,
+
+277
+00:13:00,378 --> 00:13:04,940
+criou o Estatuto da Magistratura Brasileira Interamericana e definiu a devida
+
+278
+00:13:04,940 --> 00:13:06,124
+diligência judicial.
+
+279
+00:13:06,574 --> 00:13:08,166
+Há base também em tratados:
+
+280
+00:13:08,166 --> 00:13:13,060
+a CEDAW, a Convenção de Belém do Pará e a jurisprudência da Corte Interamericana de
+
+281
+00:13:13,060 --> 00:13:14,063
+Direitos Humanos.
+
+282
+00:13:14,513 --> 00:13:18,913
+Na prática, a devida diligência exige que o juiz faça perguntas concretas.
+
+283
+00:13:19,313 --> 00:13:20,648
+Quem cuida diariamente?
+
+284
+00:13:21,098 --> 00:13:22,433
+Quem tem renda formal?
+
+285
+00:13:22,883 --> 00:13:26,459
+Quem controla os documentos e tem acesso às informações bancárias?
+
+286
+00:13:26,909 --> 00:13:28,569
+Quem suporta o risco do atraso?
+
+287
+00:13:29,019 --> 00:13:31,974
+Quem perde trabalho para resolver a falta de pagamento?
+
+288
+00:13:31,974 --> 00:13:32,887
+Quem se endivida?
+
+289
+00:13:33,337 --> 00:13:36,218
+E quem usa a criança como instrumento de pressão?
+
+290
+00:13:36,218 --> 00:13:38,864
+Essas perguntas não quebram a imparcialidade.
+
+291
+00:13:38,864 --> 00:13:40,805
+Elas qualificam a imparcialidade.
+
+292
+00:13:41,255 --> 00:13:44,924
+O juiz precisa saber distinguir duas situações bem diferentes.
+
+293
+00:13:45,324 --> 00:13:47,531
+De um lado, a impossibilidade real.
+
+294
+00:13:47,531 --> 00:13:52,513
+Paulo perdeu o emprego, adoeceu, não tem contas nem bens, e comprova tudo isso.
+
+295
+00:13:52,513 --> 00:13:55,288
+É caso de revisão da pensão, não de punição.
+
+296
+00:13:55,738 --> 00:13:57,910
+Do outro, a inadimplência estratégica.
+
+297
+00:13:57,910 --> 00:14:00,768
+Marcos tem dinheiro circulando em contas digitais,
+
+298
+00:14:00,768 --> 00:14:03,226
+mas só paga quando a ex faz o que ele quer,
+
+299
+00:14:03,226 --> 00:14:06,942
+e passou a atrasar depois que ela começou um novo relacionamento.
+
+300
+00:14:06,942 --> 00:14:09,743
+Aqui, o atraso é controle, é violência econômica.
+
+301
+00:14:09,743 --> 00:14:14,202
+E é justamente nesse caso que a transferência automática faz toda a diferença.
+
+302
+00:14:14,652 --> 00:14:16,719
+Cuidado para não exagerar na prova.
+
+303
+00:14:16,719 --> 00:14:20,263
+A perspectiva de gênero não elimina as garantias do devedor.
+
+304
+00:14:20,263 --> 00:14:23,571
+Ao contrário, ela exige decisões mais bem fundamentadas.
+
+305
+00:14:23,971 --> 00:14:27,779
+A Lei do Pix Pensão deve respeitar a proporcionalidade e o contraditório,
+
+306
+00:14:28,229 --> 00:14:32,699
+os limites de valor e as impenhorabilidades previstas em lei, quando aplicáveis,
+
+307
+00:14:33,149 --> 00:14:36,225
+a proteção de dados e a possibilidade de impugnação.
+
+308
+00:14:36,675 --> 00:14:41,201
+O que ela não permite é usar a invocação genérica de garantias para manter a pensão
+
+309
+00:14:41,201 --> 00:14:42,074
+sem efetividade.
+
+310
+00:14:42,524 --> 00:14:45,001
+O autor faz uma aprovação crítica da lei.
+
+311
+00:14:45,001 --> 00:14:49,714
+Aprovação, porque a técnica combina com a urgência da pensão e com a realidade
+
+312
+00:14:49,714 --> 00:14:50,862
+financeira digital.
+
+313
+00:14:50,862 --> 00:14:55,938
+Crítica, porque a efetividade depende de regulamentação e de sensibilidade judicial.
+
+314
+00:14:55,938 --> 00:14:58,294
+Veja as controvérsias que devem surgir.
+
+315
+00:14:58,694 --> 00:15:01,016
+Contas conjuntas e múltiplas contas.
+
+316
+00:15:01,466 --> 00:15:04,706
+Valores de natureza impenhorável e atividade empresarial.
+
+317
+00:15:05,156 --> 00:15:08,836
+Erro operacional, segredo de justiça e proteção de dados.
+
+318
+00:15:09,286 --> 00:15:12,386
+E o alcance da ordem nos títulos extrajudiciais.
+
+319
+00:15:12,836 --> 00:15:17,521
+Há ainda o risco de aplicação desigual entre tribunais com mais ou menos tecnologia.
+
+320
+00:15:17,521 --> 00:15:21,536
+E o ésse tê jota provavelmente vai ter que definir os limites da medida,
+
+321
+00:15:21,536 --> 00:15:25,887
+sua relação com o artigo oitocentos e cinquenta e quatro e com a prisão civil.
+
+322
+00:15:26,337 --> 00:15:27,162
+Para concluir.
+
+323
+00:15:27,162 --> 00:15:29,931
+A Lei do Pix Pensão é uma mudança de paradigma.
+
+324
+00:15:29,931 --> 00:15:34,881
+A pensão deixa de depender da memória, da boa vontade ou da conveniência do devedor,
+
+325
+00:15:34,881 --> 00:15:39,830
+e passa a ser tratada como obrigação periódica, essencial e tecnicamente executável.
+
+326
+00:15:40,430 --> 00:15:43,105
+Mas a tecnologia, sozinha, não faz justiça.
+
+327
+00:15:43,105 --> 00:15:46,465
+A automação apenas acelera o que o Direito compreende.
+
+328
+00:15:46,465 --> 00:15:52,001
+Se o Judiciário enxergar a inadimplência como problema constitucional, social, econômico,
+
+329
+00:15:52,001 --> 00:15:56,481
+intergeracional e de gênero, a lei vira instrumento de direitos humanos.
+
+330
+00:15:56,481 --> 00:15:57,538
+Como diz o autor:
+
+331
+00:15:57,538 --> 00:16:02,017
+em matéria de alimentos, justiça tardia é, quase sempre, justiça negada.
+
+332
+00:16:02,617 --> 00:16:06,158
+Antes do quiz, uma revisão relâmpago com todos os macetes.
+
+333
+00:16:06,558 --> 00:16:07,952
+Família na Constituição:
+
+334
+00:16:07,952 --> 00:16:11,783
+duzentos e vinte e seis planeja, duzentos e vinte e sete prioriza,
+
+335
+00:16:11,783 --> 00:16:13,466
+duzentos e vinte e nove cria.
+
+336
+00:16:13,916 --> 00:16:15,215
+As cinco dimensões:
+
+337
+00:16:15,215 --> 00:16:17,539
+Cada Sem-pensão É Injustiça Grave.
+
+338
+00:16:17,989 --> 00:16:21,868
+Quinhentos e vinte e oito prende, quinhentos e vinte e nove desconta,
+
+339
+00:16:21,868 --> 00:16:24,061
+quinhentos e vinte e nove A automatiza.
+
+340
+00:16:24,511 --> 00:16:25,823
+Conteúdo da decisão:
+
+341
+00:16:25,823 --> 00:16:27,333
+Isso Vale Todo Cuidado:
+
+342
+00:16:27,333 --> 00:16:29,236
+A Justiça Protege o Sustento.
+
+343
+00:16:29,686 --> 00:16:30,291
+Sem saldo:
+
+344
+00:16:30,291 --> 00:16:34,707
+Trava, Fala, Penhora, Transfere em vinte e quatro horas, e se não bastar,
+
+345
+00:16:34,707 --> 00:16:36,280
+quinhentos e vinte e oito.
+
+346
+00:16:36,730 --> 00:16:37,567
+E não esqueça:
+
+347
+00:16:37,567 --> 00:16:42,106
+Pix é apelido, a vacatio é de um ano, e a éle gê pê dê está expressa na lei.
+
+348
+00:16:42,556 --> 00:16:43,661
+Agora é com você!
+
+349
+00:16:43,661 --> 00:16:44,831
+São dez perguntas.
+
+350
+00:16:44,831 --> 00:16:50,357
+Depois de cada uma, você terá alguns segundos para pensar antes da resposta aparecer.
+
+351
+00:16:50,357 --> 00:16:53,412
+Se precisar de mais tempo, é só pausar o vídeo.
+
+352
+00:16:53,412 --> 00:16:53,997
+Vamos lá!
+
+353
+00:16:54,497 --> 00:16:55,288
+Pergunta um.
+
+354
+00:16:55,288 --> 00:16:59,242
+Em qual artigo do Código de Processo Civil a Lei quinze mil,
+
+355
+00:16:59,242 --> 00:17:02,603
+quatrocentos e setenta e nove colocou o Pix Pensão?
+
+356
+00:17:02,603 --> 00:17:03,130
+Letra a:
+
+357
+00:17:03,130 --> 00:17:05,305
+Artigo quinhentos e vinte e oito.
+
+358
+00:17:05,305 --> 00:17:05,898
+Letra bê:
+
+359
+00:17:05,898 --> 00:17:08,073
+Artigo quinhentos e vinte e nove.
+
+360
+00:17:08,073 --> 00:17:08,666
+Letra cê:
+
+361
+00:17:08,666 --> 00:17:10,973
+Artigo quinhentos e vinte e nove A.
+
+362
+00:17:10,973 --> 00:17:11,566
+Letra dê:
+
+363
+00:17:11,566 --> 00:17:14,136
+Artigo oitocentos e cinquenta e quatro.
+
+364
+00:17:19,436 --> 00:17:20,016
+Resposta:
+
+365
+00:17:20,016 --> 00:17:22,915
+letra cê, artigo quinhentos e vinte e nove A.
+
+366
+00:17:22,915 --> 00:17:23,366
+Lembre:
+
+367
+00:17:23,366 --> 00:17:24,654
+o A é de automático.
+
+368
+00:17:24,654 --> 00:17:29,099
+Quinhentos e vinte e oito prende, quinhentos e vinte e nove desconta.
+
+369
+00:17:30,099 --> 00:17:31,037
+Pergunta dois.
+
+370
+00:17:31,037 --> 00:17:35,124
+Quem pode pedir a transferência automática, e em que momento?
+
+371
+00:17:35,124 --> 00:17:35,660
+Letra a:
+
+372
+00:17:35,660 --> 00:17:37,938
+Só o juiz, de ofício, na sentença.
+
+373
+00:17:37,938 --> 00:17:38,541
+Letra bê:
+
+374
+00:17:38,541 --> 00:17:42,361
+O exequente, em qualquer fase do cumprimento de sentença.
+
+375
+00:17:42,361 --> 00:17:42,964
+Letra cê:
+
+376
+00:17:42,964 --> 00:17:44,840
+Apenas o Ministério Público.
+
+377
+00:17:44,840 --> 00:17:45,443
+Letra dê:
+
+378
+00:17:45,443 --> 00:17:47,520
+O devedor, depois de ser preso.
+
+379
+00:17:52,820 --> 00:17:53,370
+Resposta:
+
+380
+00:17:53,370 --> 00:17:53,920
+letra bê.
+
+381
+00:17:53,920 --> 00:17:58,197
+O exequente pode requerer em qualquer fase do cumprimento de sentença.
+
+382
+00:17:59,197 --> 00:18:00,232
+Pergunta três.
+
+383
+00:18:00,232 --> 00:18:01,711
+Verdadeiro ou falso:
+
+384
+00:18:01,711 --> 00:18:05,557
+a lei obriga que a transferência seja feita por Pix.
+
+385
+00:18:05,557 --> 00:18:06,148
+Letra a:
+
+386
+00:18:06,148 --> 00:18:06,962
+verdadeiro.
+
+387
+00:18:06,962 --> 00:18:07,627
+Letra bê:
+
+388
+00:18:07,627 --> 00:18:08,071
+falso.
+
+389
+00:18:13,371 --> 00:18:13,957
+Resposta:
+
+390
+00:18:13,957 --> 00:18:14,348
+falso.
+
+391
+00:18:14,348 --> 00:18:16,236
+Pix Pensão é apelido popular.
+
+392
+00:18:16,236 --> 00:18:21,965
+A lei fala em transferência automática, e a forma tecnológica depende de regulamentação.
+
+393
+00:18:22,965 --> 00:18:23,999
+Pergunta quatro.
+
+394
+00:18:23,999 --> 00:18:26,969
+No dia da transferência não há saldo na conta.
+
+395
+00:18:26,969 --> 00:18:28,519
+O que acontece primeiro?
+
+396
+00:18:28,519 --> 00:18:29,036
+Letra a:
+
+397
+00:18:29,036 --> 00:18:30,780
+Prisão imediata do devedor.
+
+398
+00:18:30,780 --> 00:18:31,361
+Letra bê:
+
+399
+00:18:31,361 --> 00:18:34,074
+O banco comunica a autoridade supervisora,
+
+400
+00:18:34,074 --> 00:18:37,497
+que torna ativos indisponíveis até o valor em atraso.
+
+401
+00:18:37,497 --> 00:18:38,078
+Letra cê:
+
+402
+00:18:38,078 --> 00:18:39,563
+O processo é arquivado.
+
+403
+00:18:39,563 --> 00:18:40,145
+Letra dê:
+
+404
+00:18:40,145 --> 00:18:42,211
+O credor perde a parcela do mês.
+
+405
+00:18:47,511 --> 00:18:48,078
+Resposta:
+
+406
+00:18:48,078 --> 00:18:48,645
+letra bê.
+
+407
+00:18:48,645 --> 00:18:49,275
+É a trava:
+
+408
+00:18:49,275 --> 00:18:52,740
+a autoridade supervisora torna os ativos indisponíveis,
+
+409
+00:18:52,740 --> 00:18:56,015
+limitada ao valor atualizado da prestação em atraso.
+
+410
+00:18:56,015 --> 00:18:58,346
+A prisão só vem depois, como plano B.
+
+411
+00:18:59,346 --> 00:19:00,393
+Pergunta cinco.
+
+412
+00:19:00,393 --> 00:19:05,418
+Rejeitada a manifestação do executado, a indisponibilidade vira penhora.
+
+413
+00:19:05,418 --> 00:19:08,839
+Em quanto tempo o juiz determina a transferência?
+
+414
+00:19:08,839 --> 00:19:09,397
+Letra a:
+
+415
+00:19:09,397 --> 00:19:10,863
+Vinte e quatro horas.
+
+416
+00:19:10,863 --> 00:19:11,491
+Letra bê:
+
+417
+00:19:11,491 --> 00:19:12,259
+Cinco dias.
+
+418
+00:19:12,259 --> 00:19:12,887
+Letra cê:
+
+419
+00:19:12,887 --> 00:19:13,724
+Quinze dias.
+
+420
+00:19:13,724 --> 00:19:14,353
+Letra dê:
+
+421
+00:19:14,353 --> 00:19:15,190
+Trinta dias.
+
+422
+00:19:20,490 --> 00:19:21,107
+Resposta:
+
+423
+00:19:21,107 --> 00:19:23,163
+letra a, vinte e quatro horas.
+
+424
+00:19:23,163 --> 00:19:25,356
+Trava, Fala, Penhora, Transfere.
+
+425
+00:19:26,356 --> 00:19:27,444
+Pergunta seis.
+
+426
+00:19:27,444 --> 00:19:30,863
+Qual é a vacatio legis da Lei do Pix Pensão?
+
+427
+00:19:30,863 --> 00:19:31,485
+Letra a:
+
+428
+00:19:31,485 --> 00:19:32,883
+Vigência imediata.
+
+429
+00:19:32,883 --> 00:19:33,583
+Letra bê:
+
+430
+00:19:33,583 --> 00:19:35,292
+Quarenta e cinco dias.
+
+431
+00:19:35,292 --> 00:19:35,992
+Letra cê:
+
+432
+00:19:35,992 --> 00:19:37,624
+Cento e oitenta dias.
+
+433
+00:19:37,624 --> 00:19:38,323
+Letra dê:
+
+434
+00:19:38,323 --> 00:19:38,867
+Um ano.
+
+435
+00:19:44,167 --> 00:19:44,786
+Resposta:
+
+436
+00:19:44,786 --> 00:19:45,957
+letra dê, um ano.
+
+437
+00:19:45,957 --> 00:19:50,500
+Tempo necessário para integrar Judiciário, Banco Central e bancos,
+
+438
+00:19:50,500 --> 00:19:52,841
+com segurança e proteção de dados.
+
+439
+00:19:53,841 --> 00:19:54,792
+Pergunta sete.
+
+440
+00:19:54,792 --> 00:20:00,159
+Os ativos financeiros do empresário individual, ligados à atividade da empresa,
+
+441
+00:20:00,159 --> 00:20:01,585
+podem ser alcançados?
+
+442
+00:20:01,585 --> 00:20:02,129
+Letra a:
+
+443
+00:20:02,129 --> 00:20:02,876
+Não, nunca.
+
+444
+00:20:02,876 --> 00:20:03,488
+Letra bê:
+
+445
+00:20:03,488 --> 00:20:05,186
+Sim, sem qualquer limite.
+
+446
+00:20:05,186 --> 00:20:05,797
+Letra cê:
+
+447
+00:20:05,797 --> 00:20:09,670
+Sim, limitado ao valor atualizado da prestação em atraso.
+
+448
+00:20:09,670 --> 00:20:10,281
+Letra dê:
+
+449
+00:20:10,281 --> 00:20:12,319
+Só com autorização do devedor.
+
+450
+00:20:17,619 --> 00:20:18,184
+Resposta:
+
+451
+00:20:18,184 --> 00:20:18,748
+letra cê.
+
+452
+00:20:18,748 --> 00:20:21,507
+Sim, mesmo afetados à atividade empresarial,
+
+453
+00:20:21,507 --> 00:20:25,457
+mas sempre limitado ao valor atualizado da prestação em atraso.
+
+454
+00:20:26,457 --> 00:20:27,391
+Pergunta oito.
+
+455
+00:20:27,391 --> 00:20:31,260
+A perspectiva de gênero elimina as garantias do executado?
+
+456
+00:20:31,260 --> 00:20:31,794
+Letra a:
+
+457
+00:20:31,794 --> 00:20:34,795
+Sim, a proteção da criança vem antes de tudo.
+
+458
+00:20:34,795 --> 00:20:35,396
+Letra bê:
+
+459
+00:20:35,396 --> 00:20:35,663
+Não:
+
+460
+00:20:35,663 --> 00:20:40,799
+exige decisões mais bem fundamentadas, com contraditório e proporcionalidade.
+
+461
+00:20:40,799 --> 00:20:41,399
+Letra cê:
+
+462
+00:20:41,399 --> 00:20:44,401
+Sim, mas só nos casos de violência doméstica.
+
+463
+00:20:44,401 --> 00:20:45,001
+Letra dê:
+
+464
+00:20:45,001 --> 00:20:47,536
+Não se aplica à execução de alimentos.
+
+465
+00:20:52,836 --> 00:20:53,392
+Resposta:
+
+466
+00:20:53,392 --> 00:20:53,948
+letra bê.
+
+467
+00:20:53,948 --> 00:20:56,729
+A perspectiva de gênero não é arbitrariedade.
+
+468
+00:20:56,729 --> 00:20:59,325
+Ela exige decisões mais bem fundamentadas.
+
+469
+00:20:59,325 --> 00:21:04,206
+O que não se admite é usar garantias genéricas para manter a pensão sem efeito.
+
+470
+00:21:05,206 --> 00:21:06,071
+Pergunta nove.
+
+471
+00:21:06,071 --> 00:21:11,258
+Qual norma tornou obrigatório o Protocolo para Julgamento com Perspectiva de Gênero?
+
+472
+00:21:11,258 --> 00:21:11,752
+Letra a:
+
+473
+00:21:11,752 --> 00:21:13,049
+A Lei Maria da Penha.
+
+474
+00:21:13,049 --> 00:21:13,604
+Letra bê:
+
+475
+00:21:13,604 --> 00:21:18,853
+A Resolução do cê ene jota quatrocentos e noventa e dois, de dois mil e vinte e três.
+
+476
+00:21:18,853 --> 00:21:19,409
+Letra cê:
+
+477
+00:21:19,409 --> 00:21:24,472
+A Recomendação do cê ene jota cento e sessenta e oito, de dois mil e vinte e seis.
+
+478
+00:21:24,472 --> 00:21:25,028
+Letra dê:
+
+479
+00:21:25,028 --> 00:21:27,992
+A Lei quinze mil, quatrocentos e setenta e nove.
+
+480
+00:21:33,292 --> 00:21:33,842
+Resposta:
+
+481
+00:21:33,842 --> 00:21:38,671
+letra bê, a Resolução quatrocentos e noventa e dois de dois mil e vinte e três.
+
+482
+00:21:38,671 --> 00:21:39,099
+Macete:
+
+483
+00:21:39,099 --> 00:21:43,316
+a Resolução obriga; a Recomendação cento e sessenta e oito aprofunda,
+
+484
+00:21:43,316 --> 00:21:45,333
+com a devida diligência judicial.
+
+485
+00:21:46,333 --> 00:21:48,210
+Pergunta dez, um caso prático.
+
+486
+00:21:48,210 --> 00:21:53,340
+O devedor é dentista autônomo, sem vínculo de emprego, e atrasa a pensão todo mês.
+
+487
+00:21:53,340 --> 00:21:57,532
+Qual técnica o artigo aponta como a mais adequada para esse perfil?
+
+488
+00:21:57,532 --> 00:21:58,032
+Letra a:
+
+489
+00:21:58,032 --> 00:22:01,285
+Desconto em folha, artigo quinhentos e vinte e nove.
+
+490
+00:22:01,285 --> 00:22:01,848
+Letra bê:
+
+491
+00:22:01,848 --> 00:22:06,103
+Transferência automática mensal, artigo quinhentos e vinte e nove A.
+
+492
+00:22:06,103 --> 00:22:06,666
+Letra cê:
+
+493
+00:22:06,666 --> 00:22:10,169
+Apenas a prisão civil, artigo quinhentos e vinte e oito.
+
+494
+00:22:10,169 --> 00:22:10,732
+Letra dê:
+
+495
+00:22:10,732 --> 00:22:12,359
+Nenhuma, só resta esperar.
+
+496
+00:22:17,659 --> 00:22:18,170
+Resposta:
+
+497
+00:22:18,170 --> 00:22:18,680
+letra bê.
+
+498
+00:22:18,680 --> 00:22:23,674
+Profissional liberal não tem folha de pagamento, então o desconto em folha não funciona.
+
+499
+00:22:23,674 --> 00:22:28,214
+A transferência automática do quinhentos e vinte e nove A foi pensada exatamente
+
+500
+00:22:28,214 --> 00:22:29,179
+para esse perfil.
+
+501
+00:22:30,179 --> 00:22:31,341
+E chegamos ao fim.
+
+502
+00:22:31,341 --> 00:22:31,922
+Parabéns!
+
+503
+00:22:31,922 --> 00:22:34,310
+Conte quantas perguntas você acertou.
+
+504
+00:22:34,310 --> 00:22:38,635
+Se errou alguma, volte ao trecho do macete correspondente e reveja.
+
+505
+00:22:39,235 --> 00:22:40,930
+Lembre-se da ideia central:
+
+506
+00:22:40,930 --> 00:22:43,002
+a pensão alimentícia não é favor.
+
+507
+00:22:43,002 --> 00:22:44,383
+É direito fundamental.
+
+508
+00:22:44,383 --> 00:22:47,083
+E com o artigo quinhentos e vinte e nove A,
+
+509
+00:22:47,083 --> 00:22:50,096
+ela deixa de depender da boa vontade do devedor.
+
+510
+00:22:50,096 --> 00:22:51,917
+Bons estudos e até a próxima!
+
