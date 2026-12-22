@@ -1,0 +1,132 @@
+{
+  "titulo": "Planejamento agregado e lote mínimo",
+  "fps": 30, "largura": 1920, "altura": 1080,
+  "atos": [
+    { "id": "ato1", "nome": "O que é", "cenas": [
+      { "id": "gancho", "falas": [
+        ["[animado] Imagina que você tem uma fábrica de sorvete."],
+        ["No verão, falta sorvete, e o cliente vai embora."],
+        ["No inverno, sobra sorvete, e o seu dinheiro congela junto."],
+        ["E aí? Produz igual o ano todo?"],
+        ["Contrata no calor e demite no frio?"],
+        ["Ou faz hora extra?"],
+        ["No caso que a gente vai resolver hoje, a escolha errada custa quatro vezes mais do que a certa."],
+        ["Bora descobrir qual é."] ] },
+      { "id": "conceito", "falas": [
+        ["Isso tem nome: planejamento agregado."],
+        ["É o processo que equilibra produção e demanda no médio prazo, geralmente de seis a doze meses.", "É o processo que equilibra produção e demanda no médio prazo, geralmente de 6 a 12 meses."],
+        ["E por que \"agregado\"?"],
+        ["Porque você não olha o picolé de uva ou o de limão."],
+        ["Você olha a fábrica inteira, a capacidade total."],
+        ["O objetivo é atender a demanda com os recursos que você tem, gastando o mínimo possível."],
+        ["E ele define três coisas: quanta gente, em que ritmo, e quanto estoque."] ] },
+      { "id": "mapa", "falas": [
+        ["Ele fica bem no meio do caminho."],
+        ["De cima, recebe a estratégia da empresa, as condições externas e as projeções de demanda."],
+        ["Pra baixo, ele vira o plano mestre de produção, que depois vira o MRP."],
+        ["E nos serviços, vira escala semanal e programa diário."] ] },
+      { "id": "botoes", "falas": [
+        ["E quando a demanda não bate com a capacidade? Você tem dois botões."],
+        ["Botão um: mexer na oferta.", "Botão 1: mexer na oferta."],
+        ["Usar estoque, contratar ou demitir, fazer hora extra, subcontratar."],
+        ["Botão dois: mexer na demanda.", "Botão 2: mexer na demanda."],
+        ["Promoção, desconto, campanha, tudo pra levar o cliente pro período mais fraco."],
+        ["Só que cada botão tem um preço. Então, bora fazer conta!"] ] }
+    ] },
+    { "id": "ato2", "nome": "O caso", "cenas": [
+      { "id": "caso", "falas": [
+        ["Esse é o caso da aula: uma fábrica com dezesseis funcionários.", "Esse é o caso da aula: uma fábrica com 16 funcionários."],
+        ["Cada um faz duas mil peças por bimestre.", "Cada um faz 2.000 peças por bimestre."],
+        ["Dá trinta e duas mil peças.", "Dá 32.000 peças."],
+        ["Agora olha a demanda: começa em vinte e quatro mil, vai subindo, bate quarenta e duas mil em setembro e outubro, e fecha o ano em trinta e quatro mil.", "Agora olha a demanda: começa em 24.000, vai subindo, bate 42.000 em setembro e outubro, e fecha o ano em 34.000."],
+        ["No total, cento e noventa e duas mil peças.", "No total, 192.000 peças."],
+        ["Dividindo por seis bimestres, dá trinta e duas mil: exatamente a capacidade.", "Dividindo por 6 bimestres, dá 32.000: exatamente a capacidade."],
+        ["Na média, fecha certinho. O problema é que cliente não compra na média!"] ] },
+      { "id": "custos", "falas": [
+        ["Anota os custos."],
+        ["Contratar: mil reais por pessoa. Demitir: três mil.", "Contratar: R$ 1.000 por pessoa. Demitir: R$ 3.000."],
+        ["Guardar uma peça por um bimestre: um real.", "Guardar uma peça por um bimestre: R$ 1."],
+        ["Peça em hora normal: dois reais. Em hora extra: dois e oitenta.", "Peça em hora normal: R$ 2,00. Em hora extra: R$ 2,80."],
+        ["Agora chuta: qual estratégia sai mais barata?"],
+        ["Estocar? Contratar e demitir? Ou hora extra?"],
+        ["Três... dois... um..."] ] }
+    ] },
+    { "id": "ato3", "nome": "3 estratégias", "cenas": [
+      { "id": "estrategia1", "falas": [
+        ["Estratégia um: manter a equipe e produzir sempre igual.", "Estratégia 1: manter a equipe e produzir sempre igual."],
+        ["Trinta e duas mil por bimestre, sem drama.", "32.000 por bimestre, sem drama."],
+        ["No começo sobra, e a sobra vira estoque: oito mil, catorze mil, dezesseis mil.", "No começo sobra, e a sobra vira estoque: 8.000, 14.000, 16.000."],
+        ["Aí chega o pico, e o estoque vai salvando: doze mil, dois mil, zero.", "Aí chega o pico, e o estoque vai salvando: 12.000, 2.000, zero."],
+        ["Ninguém é contratado, ninguém é demitido."],
+        ["Mas, somando tudo o que ficou guardado, são cinquenta e duas mil peças, a um real cada.", "Mas, somando tudo o que ficou guardado, são 52.000 peças, a R$ 1 cada."],
+        ["Custo extra: cinquenta e dois mil reais.", "Custo extra: R$ 52.000."] ] },
+      { "id": "estrategia2", "falas": [
+        ["Estratégia dois: correr atrás da demanda.", "Estratégia 2: correr atrás da demanda."],
+        ["Caiu o pedido, demite. Subiu, contrata."],
+        ["A equipe vai de dezesseis pra doze, sobe até vinte e um, e cai pra dezessete.", "A equipe vai de 16 pra 12, sobe até 21, e cai pra 17."],
+        ["Estoque? Zero."],
+        ["Só que, no ano, foram nove contratações e oito demissões.", "Só que, no ano, foram 9 contratações e 8 demissões."],
+        ["Nove mil pra contratar, mais vinte e quatro mil pra demitir.", "R$ 9.000 pra contratar, mais R$ 24.000 pra demitir."],
+        ["Custo extra: trinta e três mil reais.", "Custo extra: R$ 33.000."],
+        ["Melhor... mas imagina o clima nessa empresa."] ] },
+      { "id": "estrategia3", "falas": [
+        ["Estratégia três: mesma equipe, e hora extra só quando aperta.", "Estratégia 3: mesma equipe, e hora extra só quando aperta."],
+        ["A fábrica produz só o que vende."],
+        ["No pico, faltam quatro mil, depois dez mil, depois duas mil peças.", "No pico, faltam 4.000, depois 10.000, depois 2.000 peças."],
+        ["São dezesseis mil peças em hora extra.", "São 16.000 peças em hora extra."],
+        ["E aqui tá a pegadinha: você não multiplica por dois e oitenta.", "E aqui tá a pegadinha: você não multiplica por R$ 2,80."],
+        ["Multiplica só pela diferença: oitenta centavos.", "Multiplica só pela diferença: R$ 0,80."],
+        ["Custo extra: doze mil e oitocentos reais!", "Custo extra: R$ 12.800!"] ] },
+      { "id": "placar", "falas": [
+        ["Placar final: cinquenta e dois mil, trinta e três mil, e doze mil e oitocentos.", "Placar final: R$ 52.000, R$ 33.000 e R$ 12.800."],
+        ["No papel, a hora extra ganha de lavada."],
+        ["Mas cuidado: essa conta ignora três coisas.", "Mas cuidado: essa conta ignora 3 coisas."],
+        ["Hora extra tem limite legal."],
+        ["Dinheiro gasto antes também tem custo."],
+        ["E estoque zero é perigoso: qualquer imprevisto vira falta."],
+        ["Por isso, na vida real, as empresas misturam as estratégias."] ] }
+    ] },
+    { "id": "ato4", "nome": "Lote mínimo", "cenas": [
+      { "id": "setup", "falas": [
+        ["Beleza, você já sabe quanto produzir. Mas quanto fazer de cada vez?"],
+        ["Aqui entra o set-up: o tempo pra preparar a máquina quando troca de produto.", "Aqui entra o set-up: o tempo pra preparar a máquina quando troca de produto."],
+        ["Ele vai da última peça do produto A até a primeira peça boa do produto B."],
+        ["Tipo a cabine que pintava geladeira branca e agora vai pintar marrom: tem que limpar tudo e trocar a tinta."],
+        ["Enquanto isso, ninguém produz nada."] ] },
+      { "id": "dilema", "falas": [
+        ["Aí vem o dilema."],
+        ["Lote grande: poucos set-ups, mas quem quer a peça D espera até a última semana do mês."],
+        ["Lote pequeno: todo mundo é atendido rápido, mas a máquina vive parando."],
+        ["O lote mínimo é o ponto de equilíbrio: o menor lote que ainda cabe no tempo que você tem."] ] },
+      { "id": "formula", "falas": [
+        ["E são só três passos.", "E são só 3 passos."],
+        ["Um: pega as horas disponíveis no mês e tira o tempo de produção e as paradas programadas. O que sobra é pra set-up.", "Um: pega as horas disponíveis no mês e tira o tempo de produção e as paradas programadas. O que sobra é pra set-up."],
+        ["Dois: divide essa sobra pela soma dos set-ups. Isso dá o número de ciclos, ou seja, quantas rodadas cabem no mês."],
+        ["Três: divide a demanda pelo número de ciclos. Pronto: lote mínimo!"] ] },
+      { "id": "exemplo", "falas": [
+        ["Na prática: a Injebras faz quatro peças na mesma injetora.", "Na prática: a Injebras faz 4 peças na mesma injetora."],
+        ["Vinte e quatro dias de oito horas dão cento e noventa e duas horas.", "24 dias de 8 horas dão 192 horas."],
+        ["Produzir tudo leva quase cento e sessenta e nove.", "Produzir tudo leva quase 169 (168,83 h)."],
+        ["Sobram vinte e três horas pra set-up.", "Sobram 23 horas pra set-up."],
+        ["Os quatro set-ups juntos somam duas horas e dez.", "Os 4 set-ups juntos somam 2 horas e 10."],
+        ["Dividindo, dá quase onze ciclos no mês.", "Dividindo, dá quase 11 ciclos no mês (10,69)."],
+        ["A peça A tem demanda de quatro mil. Dividido pelos ciclos: lote mínimo de trezentas e setenta e quatro peças.", "A peça A tem demanda de 4.000. Dividido pelos ciclos: lote mínimo de 374 peças."] ] },
+      { "id": "reducao", "falas": [
+        ["Agora, a mágica: só reduzindo o set-up, de cento e trinta pra sessenta e oito minutos...", "Agora, a mágica: só reduzindo o set-up, de 130 pra 68 minutos..."],
+        ["os ciclos quase dobram, e o lote da peça A cai pra cento e noventa e cinco.", "os ciclos quase dobram, e o lote da peça A cai pra 195."],
+        ["Mesma máquina, mesma equipe, e muito mais flexibilidade."] ] }
+    ] },
+    { "id": "ato5", "nome": "Revisão", "cenas": [
+      { "id": "resumo", "falas": [
+        ["Resumindo: planejamento agregado equilibra demanda e capacidade no médio prazo."],
+        ["Estoque, equipe ou hora extra: todo caminho tem um custo. Então, compara!"],
+        ["E no lote mínimo: sobra de tempo, ciclos, lote. Nessa ordem."] ] },
+      { "id": "desafio", "falas": [
+        ["Agora é com você. Pausa o vídeo e calcula o lote da peça B."],
+        ["Demanda de seis mil, dez vírgula sessenta e nove ciclos.", "Demanda de 6.000, 10,69 ciclos."],
+        ["A resposta sai em três... dois... um...", "A resposta sai em 3... 2... 1..."],
+        ["Quinhentas e sessenta e uma peças!", "561 peças!"],
+        ["Acertou? Então tá pronto pra prova. Bons estudos!"] ] }
+    ] }
+  ]
+}

@@ -104,6 +104,20 @@ npm run render:si:audio                 # com public/audio-suspeicao-impedimento
 npm run narracao:si && npm run render:si:narracao   # ElevenLabs por cena
 ```
 
+## "Planejamento agregado e lote mínimo" (`PlanejamentoAgregado`)
+
+Videoaula horizontal (1920×1080, 30 fps, ~6min40) da aula 1 e 2 de Administração da
+Produção II. Falas e legendas em `src/planejamento-agregado/roteiro.json`
+(cada fala é `[texto falado, legenda]`).
+
+As animações seguem `tempos.json` (início e fim de cada fala, em segundos):
+
+- `node scripts/pa-tempos.mjs` estima os tempos sem áudio;
+- com narração, grave ali os tempos reais e liste os arquivos em `audios`
+  (`[{ "arquivo": "ato1.mp3", "inicio": 0.3 }]`, em `public/planejamento-agregado/`).
+
+Trilha e efeitos são sintetizados por `python3 scripts/pa-sons.py`. Render: `npm run render:pa`.
+
 ## Marca "Narrando o Direito"
 
 Logo em `src/marca/Logo.jsx` (símbolo: balão de fala + balança da justiça + ondas
