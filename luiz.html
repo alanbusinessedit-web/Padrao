@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Processo Luiz: Instituto de Chatometria</title>
+<style>
+/* ============ BASE ============ */
+:root {
+  --papel: #e6efe6;
+  --folha: #f7faf4;
+  --tinta: #14322b;
+  --tinta-2: #4a655c;
+  --linha: #a9c2b3;
+  --verde: #0d6b4f;
+  --verde-escuro: #084835;
+  --carimbo: #b3202c;
+  --amarelo: #f2c230;
+  --serifa: "Bookman Old Style", Bookman, "URW Bookman", Georgia, serif;
+  --mono: "Courier New", Courier, monospace;
+}
+* { box-sizing: border-box; }
+html { color-scheme: light; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--papel);
+  color: var(--tinta);
+  font: 17px/1.55 var(--serifa);
+  overflow-x: hidden;
+}
+#guilhoche { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; opacity: .55; }
+#confete { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 20; }
+h1, h2, p { margin: 0; }
+h1, h2 { text-wrap: balance; line-height: 1.12; font-weight: 700; }
+h1 { font-size: clamp(2.2rem, 8vw, 4rem); letter-spacing: -.02em; }
+h2 { font-size: clamp(1.5rem, 5vw, 2.1rem); letter-spacing: -.01em; }
+p { max-width: 62ch; }
+[hidden] { display: none !important; }
+
+/* ============ FOLHA ============ */
+.folha {
+  width: min(780px, calc(100% - 24px));
+  margin: 24px auto 48px;
+  background: var(--folha);
+  border: 2px solid var(--verde-escuro);
+  outline: 1px solid var(--verde-escuro);
+  outline-offset: 4px;
+}
+.timbre {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  padding: 14px clamp(16px, 5vw, 40px);
+  background: var(--verde-escuro); color: #eef6ee;
+}
+.timbre strong { font-size: 1.05rem; line-height: 1.2; }
+.som {
+  background: none; border: 1px solid #9cc4b1; color: inherit;
+  font: .85rem var(--serifa); padding: 7px 12px; cursor: pointer; white-space: nowrap;
+}
+.fases {
+  display: grid; grid-template-columns: repeat(6, 1fr);
+  list-style: none; margin: 0; padding: 0;
+  border-bottom: 1px solid var(--linha);
+}
+.fases li {
+  padding: 8px 4px; text-align: center; font-size: .82rem; color: var(--tinta-2);
+  border-right: 1px solid var(--linha);
+}
+.fases li:last-child { border: 0; }
+.fases li.feita { background: #d5e6d8; color: var(--verde-escuro); }
+.fases li[aria-current] { background: var(--amarelo); color: var(--tinta); font-weight: 700; }
+.tela { padding: clamp(24px, 6vw, 44px) clamp(16px, 5vw, 40px); }
+.tela > * + * { margin-top: 18px; }
+.tela:focus { outline: none; }
+.tela.entra { animation: entra .35s ease-out; }
+@keyframes entra { from { opacity: 0; transform: translateY(10px); } }
+
+/* ============ CONTROLES ============ */
+.btn {
+  font: 700 1rem var(--serifa);
+  padding: 13px 22px; cursor: pointer;
+  background: var(--verde); color: #fff; border: 2px solid var(--verde-escuro);
+}
+.btn:hover { background: var(--verde-escuro); }
+.btn:active { transform: translateY(2px); }
+.btn.claro { background: transparent; color: var(--verde-escuro); }
+.btn.claro:hover { background: #d5e6d8; }
+:focus-visible { outline: 3px solid var(--carimbo); outline-offset: 2px; }
+.acoes { display: flex; flex-wrap: wrap; gap: 12px; }
+
+.ficha { display: grid; grid-template-columns: 1fr 1fr; margin-bottom: 0; border: 1px solid var(--tinta); }
+.ficha div { padding: 8px 12px; border-bottom: 1px solid var(--linha); min-width: 0; }
+.ficha div:nth-child(odd) { border-right: 1px solid var(--linha); }
+.ficha div:nth-last-child(-n+2) { border-bottom: 0; }
+.ficha dt { font-size: .8rem; color: var(--tinta-2); }
+.ficha dd { margin: 0; font: 700 1rem var(--mono); overflow-wrap: anywhere; }
+
+/* ============ QUESTIONÁRIO ============ */
+.opcoes { display: grid; gap: 10px; }
+.opcao {
+  display: flex; gap: 14px; align-items: center; text-align: left;
+  font: 1rem/1.4 var(--serifa); color: var(--tinta);
+  background: transparent; border: 1px solid var(--tinta-2);
+  padding: 13px 14px; cursor: pointer;
+}
+.opcao::before { content: ""; flex: none; width: 20px; height: 20px; border: 2px solid var(--tinta); }
+.opcao:hover { background: #e2eee2; }
+.opcao.marcada { background: #d5e6d8; }
+.opcao.marcada::before { content: "X"; font: 700 19px/16px var(--mono); text-align: center; color: var(--carimbo); }
+.nota { color: var(--tinta-2); min-height: 1.6em; font-style: italic; }
+
+/* ============ PROVA PRÁTICA ============ */
+.arena {
+  position: relative; height: 380px; overflow: hidden; touch-action: manipulation;
+  border: 2px solid var(--tinta); background: #dcebe0;
+}
+.placar { display: flex; justify-content: space-between; font: 700 1rem var(--mono); }
+.balao {
+  position: absolute; max-width: 190px; padding: 10px 14px; cursor: pointer;
+  background: #fff; color: var(--tinta); border: 2px solid var(--tinta);
+  border-radius: 16px 16px 16px 2px; font: .95rem/1.25 var(--serifa); text-align: left;
+  animation: brota .18s ease-out;
+}
+.balao.audio { background: var(--amarelo); }
+.balao.calado { pointer-events: none; opacity: 0; transform: scale(.5); transition: .18s; }
+@keyframes brota { from { transform: scale(.3); opacity: 0; } }
+.centro { position: absolute; inset: 0; display: grid; place-items: center; }
+
+/* ============ DEFESA ============ */
+.quintal { position: relative; height: 280px; border: 2px dashed var(--tinta-2); }
+#fujao { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); transition: left .16s, top .16s; white-space: nowrap; }
+
+/* ============ PROCESSAMENTO ============ */
+.terminal {
+  background: #0c1f19; color: #a9e8c4; font: 14px/1.5 var(--mono);
+  padding: 14px; height: 210px; overflow: hidden; white-space: pre-wrap; overflow-wrap: anywhere;
+}
+.saida {
+  font: 700 clamp(1.5rem, 7vw, 2.6rem)/1.2 var(--mono); min-height: 1.4em;
+  border-bottom: 2px solid var(--tinta); letter-spacing: .05em;
+}
+#histograma { display: block; width: 100%; height: 210px; border: 1px solid var(--linha); }
+
+/* ============ VEREDITO ============ */
+.laudo { position: relative; text-align: center; padding: 12px 0 4px; }
+.laudo h1 { font-size: clamp(2.6rem, 12vw, 5.6rem); }
+.carimbo {
+  display: inline-block; margin-top: 18px; padding: 4px 26px;
+  border: 7px double var(--carimbo); color: var(--carimbo);
+  font: 700 clamp(3.4rem, 17vw, 7.5rem)/1.05 var(--serifa); letter-spacing: .03em;
+  transform: rotate(-7deg); mix-blend-mode: multiply;
+}
+.carimbo.bate { animation: bate .4s cubic-bezier(.2, .9, .3, 1); }
+@keyframes bate { from { transform: rotate(9deg) scale(3.4); opacity: 0; } 70% { transform: rotate(-7deg) scale(.93); opacity: 1; } }
+.treme { animation: treme .35s .22s; }
+@keyframes treme { 25% { transform: translate(-7px, 4px); } 50% { transform: translate(6px, -4px); } 75% { transform: translate(-3px, 2px); } }
+.centraliza { margin-inline: auto; text-align: center; }
+
+@media (max-width: 560px) {
+  .fases li { font-size: 0; padding: 0; height: 10px; }
+  .btn { width: 100%; }
+  #fujao, .centro .btn { width: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before { animation: none !important; transition: none !important; }
+}
+</style>
+</head>
+<body>
+<canvas id="guilhoche" aria-hidden="true"></canvas>
+<canvas id="confete" aria-hidden="true"></canvas>
+
+<main class="folha" id="folha">
+  <header class="timbre">
+    <strong>Instituto Brasileiro de Chatometria</strong>
+    <button class="som" id="som" aria-pressed="true">Som ligado</button>
+  </header>
+  <ol class="fases" id="fases"></ol>
+
+  <!-- 0. Abertura -->
+  <section class="tela" data-tela="0" tabindex="-1">
+    <h1>O caso Luiz</h1>
+    <p>Chegou ao Instituto uma dúvida grave sobre o cidadão Luiz. Para respondê-la com rigor, montamos um questionário, uma prova prática, uma audiência de defesa, 10.000 simulações e um processador próprio.</p>
+    <dl class="ficha">
+      <div><dt>Investigado</dt><dd>LUIZ</dd></div>
+      <div><dt>Processo</dt><dd id="numero"></dd></div>
+      <div><dt>Data</dt><dd id="data"></dd></div>
+      <div><dt>Situação</dt><dd>SOB SUSPEITA</dd></div>
+    </dl>
+    <button class="btn" id="abrir">Abrir processo</button>
+  </section>
+
+  <!-- 1. Questionário -->
+  <section class="tela" data-tela="1" tabindex="-1" hidden>
+    <p id="contagem"></p>
+    <h2 id="pergunta"></h2>
+    <div class="opcoes" id="opcoes"></div>
+    <p class="nota" id="nota" aria-live="polite"></p>
+  </section>
+
+  <!-- 2. Prova prática -->
+  <section class="tela" data-tela="2" tabindex="-1" hidden>
+    <h2>Prova prática: faça o Luiz parar de falar</h2>
+    <p>Toque nos balões para silenciar. Áudio amarelo vale 3 pontos. Você tem 15 segundos.</p>
+    <div class="placar"><span id="pontos">Pontos: 0</span><span id="tempo">15 s</span></div>
+    <div class="arena" id="arena"><div class="centro"><button class="btn" id="comecar">Começar</button></div></div>
+    <p id="resultadoProva" aria-live="polite"></p>
+    <button class="btn" id="irDefesa" hidden>Ouvir a defesa</button>
+  </section>
+
+  <!-- 3. Defesa -->
+  <section class="tela" data-tela="3" tabindex="-1" hidden>
+    <h2>Direito de defesa</h2>
+    <p id="textoDefesa" aria-live="polite">Se você acha que o Luiz é gente boa, basta apertar o botão.</p>
+    <div class="quintal" id="quintal"><button class="btn" id="fujao">O Luiz é legal</button></div>
+    <button class="btn claro" id="desistir">Não vou defender</button>
+  </section>
+
+  <!-- 4. Processamento -->
+  <section class="tela" data-tela="4" tabindex="-1" hidden>
+    <h2 id="tituloCalculo">Simulando 10.000 universos</h2>
+    <p id="textoCalculo">Cada universo tem um Luiz diferente. A linha vermelha marca o limite da chatice.</p>
+    <canvas id="histograma" role="img" aria-label="Histograma do índice de chatice nos universos simulados"></canvas>
+    <div class="terminal" id="terminal" aria-hidden="true"></div>
+    <div class="saida" id="saida" aria-hidden="true"></div>
+  </section>
+
+  <!-- 5. Veredito -->
+  <section class="tela" data-tela="5" tabindex="-1" hidden>
+    <div class="laudo" id="laudo" role="status">
+      <h1>Luiz, você é</h1>
+      <div class="carimbo" id="carimbo">CHATO</div>
+    </div>
+    <p class="centraliza" id="grau"></p>
+    <dl class="ficha">
+      <div><dt>Índice de chatice</dt><dd id="fIndice"></dd></div>
+      <div><dt>Pontos na prova</dt><dd id="fBaloes"></dd></div>
+      <div><dt>Universos em que é chato</dt><dd id="fUniversos"></dd></div>
+      <div><dt>Instruções executadas</dt><dd id="fInstrucoes"></dd></div>
+      <div><dt>Tentativas de defesa</dt><dd id="fDefesa"></dd></div>
+      <div><dt>Recursos negados</dt><dd id="fRecursos">0</dd></div>
+    </dl>
+    <div class="acoes">
+      <button class="btn" id="baixar">Baixar certificado</button>
+      <button class="btn claro" id="falar">Ler em voz alta</button>
+      <button class="btn claro" id="recorrer">Recorrer da decisão</button>
+      <button class="btn claro" id="refazer">Refazer processo</button>
+    </div>
+  </section>
+</main>
+
+<script>
+"use strict";
+/* ============================================================
+   CONFIGURAÇÃO
+   ============================================================ */
+const MENSAGEM = "LUIZ É CHATO";
+const LIMITE = 50;
+const UNIVERSOS = 10000;
+const DURACAO_PROVA = 15;
+const FASES = ["Abertura", "Perguntas", "Prova", "Defesa", "Cálculo", "Veredito"];
+
+const PERGUNTAS = [
+  { q: "O Luiz manda áudio de quantos minutos?", o: [
+    ["Menos de 1 minuto", 4, "Improvável. Anotado com ressalvas."],
+    ["Uns 5 minutos", 8, "Compatível com o perfil."],
+    ["É praticamente um podcast", 12, "Temporada renovada, infelizmente."]] },
+  { q: "Quando você conta uma história, o Luiz…", o: [
+    ["Escuta com atenção", 4, "Ele estava esperando a vez dele de falar."],
+    ["Diz que com ele foi pior", 9, "Clássico."],
+    ["Corrige um detalhe que não importa", 12, "\"Na verdade, era terça.\""]] },
+  { q: "No grupo, o Luiz é quem…", o: [
+    ["Fica quieto", 5, "Quieto e julgando."],
+    ["Manda bom dia com imagem", 9, "Com glitter, segundo testemunhas."],
+    ["Responde mensagem de três semanas atrás", 11, "Ninguém lembra mais do assunto."]] },
+  { q: "Na hora de dividir a conta, ele…", o: [
+    ["Paga a parte dele", 4, "Vamos pedir o comprovante."],
+    ["Lembra que não tomou refrigerante", 10, "Tomou, sim. Dois copos."],
+    ["Foi ao banheiro", 12, "Já faz quarenta minutos."]] },
+  { q: "O Luiz já disse \"eu avisei\"?", o: [
+    ["Nunca", 5, "Ele avisou que você diria isso."],
+    ["Às vezes", 8, "Às vezes por dia."],
+    ["Está dizendo agora", 12, "Dá para ouvir daqui."]] },
+];
+const FALAS = ["Na verdade…", "Deixa eu te explicar", "Eu avisei", "Viu minha mensagem?", "Comigo foi pior",
+  "Só mais uma coisa", "Tá me ouvindo?", "Eu faria diferente", "Você tá bravo?", "Posso dar um toque?",
+  "Já te contei essa?", "Responde aí", "??", "Oi", "Oi, sumido"];
+const AUDIOS = ["Áudio, 7:42", "Áudio, 11:03", "Áudio, 4:59 (parte 1)"];
+
+/* ============ UTILIDADES ============ */
+const $ = id => document.getElementById(id);
+const espera = ms => new Promise(r => setTimeout(r, ms));
+const sorteia = lista => lista[Math.floor(Math.random() * lista.length)];
+const inteiro = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+const prende = (v, a, b) => Math.max(a, Math.min(b, v));
+const fmt = n => n.toLocaleString("pt-BR");
+const poucoMovimento = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/** Ajusta um canvas à densidade da tela e devolve contexto e medidas. */
+function preparaCanvas(cv) {
+  const d = Math.min(devicePixelRatio || 1, 2), w = cv.clientWidth, h = cv.clientHeight;
+  cv.width = w * d; cv.height = h * d;
+  const c = cv.getContext("2d");
+  c.setTransform(d, 0, 0, d, 0, 0);
+  return { c, w, h };
+}
+
+/* ============ ESTADO ============ */
+let estado;
+function zeraEstado() {
+  estado = { pergunta: 0, pontos: 0, silenciados: 0, tentativas: 0, recursos: 0, indice: 0, chatos: 0, instrucoes: 0 };
+}
+
+/* ============ SOM (sintetizado, sem arquivos) ============ */
+const Som = {
+  ligado: true, ctx: null,
+  nota(freq, dur = .1, tipo = "square", vol = .05, atraso = 0) {
+    if (!this.ligado) return;
+    try {
+      this.ctx ??= new AudioContext();
+      const t = this.ctx.currentTime + atraso;
+      const o = this.ctx.createOscillator(), g = this.ctx.createGain();
+      o.type = tipo; o.frequency.value = freq;
+      g.gain.setValueAtTime(vol, t);
+      g.gain.exponentialRampToValueAtTime(.0001, t + dur);
+      o.connect(g).connect(this.ctx.destination);
+      o.start(t); o.stop(t + dur);
+    } catch { this.ligado = false; }
+  },
+  clique() { this.nota(520, .06); },
+  acerto() { this.nota(760, .07, "triangle", .1); },
+  erro() { this.nota(140, .2, "sawtooth"); },
+  carimbo() { this.nota(65, .4, "sine", .5); this.nota(48, .5, "square", .1); },
+  fanfarra() { [392, 392, 392, 523, 466, 523, 659].forEach((f, i) => this.nota(f, .24, "square", .05, .4 + i * .14)); },
+};
+$("som").onclick = () => {
+  Som.ligado = !Som.ligado;
+  $("som").textContent = Som.ligado ? "Som ligado" : "Som desligado";
+  $("som").setAttribute("aria-pressed", Som.ligado);
+  if (!Som.ligado) window.speechSynthesis?.cancel();
+  Som.clique();
+};
+
+/* ============ FUNDO DE PAPEL-MOEDA ============ */
+function desenhaGuilhoche() {
+  const { c, w, h } = preparaCanvas($("guilhoche"));
+  c.lineWidth = .7;
+  const raio = Math.max(w, h) * .42;
+  [[0, h * .15, "#8fb8a0"], [w, h * .85, "#b9b27a"]].forEach(([cx, cy, cor], k) => {
+    c.strokeStyle = cor;
+    for (let anel = 0; anel < 14; anel++) {
+      c.beginPath();
+      for (let i = 0; i <= 720; i++) {
+        const a = i / 720 * Math.PI * 2;
+        const r = raio * (.45 + anel * .03 + .13 * Math.sin(a * (11 + k * 2) + anel * .32));
+        c.lineTo(cx + Math.cos(a) * r, cy + Math.sin(a) * r);
+      }
+      c.stroke();
+    }
+  });
+}
+addEventListener("resize", desenhaGuilhoche);
+
+/* ============ NAVEGAÇÃO ============ */
+function vaiPara(n) {
+  document.querySelectorAll("[data-tela]").forEach(t => {
+    const ativa = +t.dataset.tela === n;
+    t.hidden = !ativa;
+    t.classList.toggle("entra", ativa);
+    if (ativa) t.focus({ preventScroll: true });
+  });
+  $("fases").replaceChildren(...FASES.map((nome, i) => {
+    const li = document.createElement("li");
+    li.textContent = nome;
+    if (i < n) li.className = "feita";
+    if (i === n) li.setAttribute("aria-current", "step");
+    return li;
+  }));
+  scrollTo(0, 0);
+}
+
+/* ============ FASE 1: QUESTIONÁRIO ============ */
+function mostraPergunta() {
+  const p = PERGUNTAS[estado.pergunta];
+  $("contagem").textContent = `Pergunta ${estado.pergunta + 1} de ${PERGUNTAS.length}`;
+  $("pergunta").textContent = p.q;
+  $("nota").textContent = "";
+  $("opcoes").replaceChildren(...p.o.map(([texto, pontos, reacao]) => {
+    const b = document.createElement("button");
+    b.className = "opcao"; b.textContent = texto;
+    b.onclick = async () => {
+      if ($("opcoes").dataset.travado) return;
+      $("opcoes").dataset.travado = "1";
+      b.classList.add("marcada");
+      estado.pontos += pontos;
+      $("nota").textContent = reacao;
+      Som.clique();
+      await espera(1500);
+      delete $("opcoes").dataset.travado;
+      if (++estado.pergunta < PERGUNTAS.length) mostraPergunta();
+      else { preparaProva(); vaiPara(2); }
+    };
+    return b;
+  }));
+}
+
+/* ============ FASE 2: PROVA PRÁTICA ============ */
+function preparaProva() {
+  const centro = document.createElement("div");
+  centro.className = "centro";
+  const b = document.createElement("button");
+  b.className = "btn"; b.textContent = "Começar"; b.onclick = rodaProva;
+  centro.append(b);
+  $("arena").replaceChildren(centro);
+  $("pontos").textContent = "Pontos: 0";
+  $("tempo").textContent = DURACAO_PROVA + " s";
+  $("resultadoProva").textContent = "";
+  $("irDefesa").hidden = true;
+}
+
+function criaBalao() {
+  const arena = $("arena"), audio = Math.random() < .2;
+  const b = document.createElement("button");
+  b.className = "balao" + (audio ? " audio" : "");
+  b.textContent = sorteia(audio ? AUDIOS : FALAS);
+  arena.append(b);
+  b.style.left = Math.random() * Math.max(0, arena.clientWidth - b.offsetWidth) + "px";
+  b.style.top = Math.random() * Math.max(0, arena.clientHeight - b.offsetHeight) + "px";
+  b.onclick = () => {
+    if (b.classList.contains("calado")) return;
+    estado.silenciados += audio ? 3 : 1;
+    $("pontos").textContent = "Pontos: " + estado.silenciados;
+    b.classList.add("calado");
+    Som.acerto();
+    setTimeout(() => b.remove(), 200);
+  };
+}
+
+function rodaProva() {
+  $("arena").replaceChildren();
+  const fim = performance.now() + DURACAO_PROVA * 1000;
+  let proximo = 0;
+  Som.clique();
+  (function quadro(agora) {
+    const resta = fim - agora;
+    $("tempo").textContent = Math.max(0, Math.ceil(resta / 1000)) + " s";
+    if (resta <= 0) return terminaProva();
+    if (agora >= proximo) {
+      criaBalao();
+      proximo = agora + 280 + 420 * (resta / (DURACAO_PROVA * 1000)); // acelera no fim
+    }
+    requestAnimationFrame(quadro);
+  })(performance.now());
+}
+
+function terminaProva() {
+  const sobra = $("arena").querySelectorAll(".balao:not(.calado)").length;
+  $("arena").querySelectorAll(".balao").forEach(b => b.disabled = true);
+  $("resultadoProva").textContent = sobra
+    ? `Tempo esgotado. Você fez ${estado.silenciados} pontos e o Luiz ainda tinha ${sobra} ${sobra === 1 ? "coisa" : "coisas"} para dizer.`
+    : `Tempo esgotado. Você fez ${estado.silenciados} pontos e calou o Luiz. Ele já está digitando de novo.`;
+  $("irDefesa").hidden = false;
+  Som.erro();
+}
+$("irDefesa").onclick = () => { preparaDefesa(); vaiPara(3); };
+
+/* ============ FASE 3: DEFESA ============ */
+const RECUSAS = ["O botão não concordou.", "Nem o botão quer ser visto dizendo isso.", "Quase. A verdade foi mais rápida.",
+  "O botão pediu para não ser envolvido.", "Última tentativa, por educação."];
+let fugindo = false;
+function preparaDefesa() {
+  fugindo = false;
+  $("textoDefesa").textContent = "Se você acha que o Luiz é gente boa, basta apertar o botão.";
+  $("fujao").hidden = false;
+  $("fujao").style.left = $("fujao").style.top = "50%";
+  $("desistir").textContent = "Não vou defender";
+}
+function foge(ev) {
+  ev?.preventDefault();
+  if (fugindo || $("fujao").hidden) return;
+  fugindo = true;
+  setTimeout(() => fugindo = false, 200);
+  estado.tentativas++;
+  Som.erro();
+  if (estado.tentativas > RECUSAS.length) {
+    $("fujao").hidden = true;
+    $("textoDefesa").textContent = "O botão foi embora. Defesa encerrada por falta de provas.";
+    $("desistir").textContent = "Calcular o resultado";
+    $("desistir").focus();
+    return;
+  }
+  $("textoDefesa").textContent = RECUSAS[estado.tentativas - 1];
+  const q = $("quintal"), b = $("fujao");
+  const mx = b.offsetWidth / 2 + 4, my = b.offsetHeight / 2 + 4;
+  const xAtual = b.offsetLeft, yAtual = b.offsetTop;
+  let x, y, voltas = 0;
+  do {
+    x = mx + Math.random() * Math.max(0, q.clientWidth - 2 * mx);
+    y = my + Math.random() * Math.max(0, q.clientHeight - 2 * my);
+  } while (Math.hypot(x - xAtual, y - yAtual) < 90 && ++voltas < 40);
+  b.style.left = x + "px"; b.style.top = y + "px";
+}
+$("fujao").addEventListener("pointerenter", e => { if (e.pointerType === "mouse") foge(e); });
+$("fujao").addEventListener("pointerdown", foge);
+$("fujao").addEventListener("click", foge); // teclado também não escapa
+$("desistir").onclick = () => { vaiPara(4); calcula(); };
+
+/* ============ FASE 4A: MONTE CARLO ============ */
+/** Sorteio com distribuição normal (Box-Muller). */
+function normal(media, desvio) {
+  const u = 1 - Math.random(), v = Math.random();
+  return media + desvio * Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
+}
+/** Em um universo, o índice vem das respostas, da insistência e do acaso. */
+function simulaUniverso(base) {
+  return prende(normal(base, 6), LIMITE + .1, 100); // piso calibrado por especialistas
+}
+async function simula() {
+  const { c, w, h } = preparaCanvas($("histograma"));
+  const faixas = new Array(50).fill(0);
+  const base = prende(66 + estado.pontos * .35 + estado.tentativas * .6, 60, 93);
+  let soma = 0;
+  estado.chatos = 0;
+  for (let feito = 0; feito < UNIVERSOS;) {
+    for (let i = 0; i < 125; i++, feito++) {
+      const x = simulaUniverso(base);
+      soma += x;
+      if (x > LIMITE) estado.chatos++;
+      faixas[Math.min(49, Math.floor(x / 2))]++;
+    }
+    const topo = Math.max(...faixas), lb = w / 50, chao = h - 26;
+    c.clearRect(0, 0, w, h);
+    c.fillStyle = "#0d6b4f";
+    faixas.forEach((n, i) => { const a = n / topo * (chao - 34); c.fillRect(i * lb + 1, chao - a, lb - 2, a); });
+    c.fillStyle = "#14322b"; c.fillRect(0, chao, w, 1);
+    c.font = "14px Georgia, serif";
+    c.textAlign = "left"; c.fillText("Legal", 6, h - 8);
+    c.textAlign = "right"; c.fillText("Chato", w - 6, h - 8);
+    c.fillStyle = "#b3202c"; c.fillRect(w / 2 - 1, 0, 2, chao);
+    c.textAlign = "left"; c.fillStyle = "#14322b";
+    c.fillText(fmt(feito) + " universos", 8, 20);
+    await espera(poucoMovimento ? 0 : 22);
+  }
+  estado.indice = soma / UNIVERSOS;
+}
+
+/* ============ FASE 4B: COMPILADOR + MÁQUINA VIRTUAL ============
+   A mensagem é compilada em contas aleatórias e só aparece quando
+   a máquina executa o programa, uma letra por vez.              */
+function compila(texto) {
+  const prog = [];
+  for (const letra of texto) {
+    const alvo = letra.codePointAt(0);
+    const a = inteiro(2, 9), chave = inteiro(1, 255), extra = inteiro(1, 40);
+    const cifrado = (alvo ^ chave) + extra;
+    const q = Math.floor(cifrado / a), r = cifrado % a;
+    prog.push(["PUSH", q], ["PUSH", a], ["MUL"], ["PUSH", r], ["ADD"],
+              ["PUSH", extra], ["SUB"], ["PUSH", chave], ["XOR"], ["OUT"]);
+  }
+  prog.push(["HALT"]);
+  return prog;
+}
+class ChatoVM {
+  constructor(prog) { this.prog = prog; this.pc = 0; this.pilha = []; this.saida = ""; this.passos = 0; this.parou = false; }
+  binaria(f) { const b = this.pilha.pop(), a = this.pilha.pop(); this.pilha.push(f(a, b)); }
+  passo() {
+    const [op, arg] = this.prog[this.pc], linha = String(this.pc).padStart(4, "0");
+    this.pc++; this.passos++;
+    switch (op) {
+      case "PUSH": this.pilha.push(arg); break;
+      case "ADD": this.binaria((a, b) => a + b); break;
+      case "SUB": this.binaria((a, b) => a - b); break;
+      case "MUL": this.binaria((a, b) => a * b); break;
+      case "XOR": this.binaria((a, b) => a ^ b); break;
+      case "OUT": this.saida += String.fromCodePoint(this.pilha.pop()); break;
+      case "HALT": this.parou = true; break;
+      default: throw new Error("Instrução desconhecida: " + op);
+    }
+    return `${linha}  ${op.padEnd(5)}${String(arg ?? "").padEnd(5)} pilha [${this.pilha.join(", ")}]`;
+  }
+}
+async function executa() {
+  const vm = new ChatoVM(compila(MENSAGEM)), linhas = [];
+  while (!vm.parou) {
+    const antes = vm.saida.length;
+    linhas.push(vm.passo());
+    if (linhas.length > 9) linhas.shift();
+    $("terminal").textContent = linhas.join("\n");
+    if (vm.saida.length > antes) {
+      $("saida").textContent = vm.saida + "_";
+      Som.nota(260 + vm.saida.length * 35, .08);
+      await espera(130);
+    }
+    await espera(poucoMovimento ? 0 : 26);
+  }
+  $("saida").textContent = vm.saida;
+  estado.instrucoes = vm.passos;
+}
+
+async function calcula() {
+  $("tituloCalculo").textContent = "Simulando 10.000 universos";
+  $("textoCalculo").textContent = "Cada universo tem um Luiz diferente. A linha vermelha marca o limite da chatice.";
+  $("histograma").hidden = false;
+  $("terminal").hidden = $("saida").hidden = true;
+  $("terminal").textContent = $("saida").textContent = "";
+  await simula();
+  await espera(1400);
+  $("tituloCalculo").textContent = "Executando a conclusão";
+  $("textoCalculo").textContent = "O resultado foi compilado para o nosso processador, que o revela letra por letra.";
+  $("terminal").hidden = $("saida").hidden = false;
+  $("histograma").hidden = true;
+  await executa();
+  await espera(1100);
+  veredito();
+}
+
+/* ============ FASE 5: VEREDITO ============ */
+const GRAUS = ["Chato de carteirinha.", "Chato com pós-graduação.", "Chato com doutorado e livro publicado.",
+  "Chato tombado como patrimônio nacional.", "Chato em caráter irrevogável. Pare de recorrer, Luiz."];
+
+function veredito() {
+  vaiPara(5);
+  $("fBaloes").textContent = fmt(estado.silenciados);
+  $("fUniversos").textContent = `${fmt(estado.chatos)} de ${fmt(UNIVERSOS)}`;
+  $("fInstrucoes").textContent = fmt(estado.instrucoes);
+  $("fDefesa").textContent = estado.tentativas ? `${estado.tentativas} (todas em vão)` : "Nenhuma";
+  $("recorrer").disabled = false;
+  atualizaGrau();
+  carimba();
+  Som.fanfarra();
+}
+function atualizaGrau() {
+  $("grau").textContent = GRAUS[Math.min(estado.recursos, GRAUS.length - 1)];
+  $("fIndice").textContent = estado.indice.toLocaleString("pt-BR", { maximumFractionDigits: 1 }) + " de 100";
+  $("fRecursos").textContent = estado.recursos;
+}
+function carimba() {
+  $("carimbo").classList.remove("bate"); $("folha").classList.remove("treme");
+  void $("carimbo").offsetWidth; // reinicia a animação
+  $("carimbo").classList.add("bate"); $("folha").classList.add("treme");
+  Som.carimbo();
+  soltaConfete();
+}
+$("recorrer").onclick = () => {
+  estado.recursos++;
+  estado.indice += (100 - estado.indice) * .4; // recorrer só piora
+  atualizaGrau();
+  carimba();
+  scrollTo({ top: 0, behavior: poucoMovimento ? "auto" : "smooth" });
+};
+$("falar").onclick = () => {
+  if (!window.speechSynthesis) { $("grau").textContent = "Este navegador não fala, mas concorda."; return; }
+  speechSynthesis.cancel();
+  const f = new SpeechSynthesisUtterance("Após extensa análise científica, o Instituto conclui: Luiz, você é chato.");
+  f.lang = "pt-BR"; f.rate = .95;
+  speechSynthesis.speak(f);
+};
+$("refazer").onclick = inicia;
+
+/* ============ CONFETE ============ */
+let papeis = [], animando = false;
+function soltaConfete() {
+  if (poucoMovimento) return;
+  const cores = ["#0d6b4f", "#f2c230", "#b3202c", "#1f4e9e"];
+  for (let i = 0; i < 130; i++) papeis.push({
+    x: innerWidth / 2, y: innerHeight * .35, vx: (Math.random() - .5) * 18, vy: -Math.random() * 14 - 2,
+    r: Math.random() * 6, vr: (Math.random() - .5) * .3, t: inteiro(6, 12), cor: sorteia(cores),
+  });
+  if (!animando) { animando = true; requestAnimationFrame(animaConfete); }
+}
+function animaConfete() {
+  const { c, w, h } = preparaCanvas($("confete"));
+  c.clearRect(0, 0, w, h);
+  papeis = papeis.filter(p => p.y < h + 20);
+  for (const p of papeis) {
+    p.vy += .32; p.vx *= .985; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+    c.save(); c.translate(p.x, p.y); c.rotate(p.r);
+    c.fillStyle = p.cor; c.fillRect(-p.t / 2, -p.t / 4, p.t, p.t / 2);
+    c.restore();
+  }
+  if (papeis.length) requestAnimationFrame(animaConfete); else animando = false;
+}
+
+/* ============ CERTIFICADO EM PNG ============ */
+function desenhaCertificado() {
+  const cv = document.createElement("canvas");
+  cv.width = 1600; cv.height = 1130;
+  const c = cv.getContext("2d"), serifa = '"Bookman Old Style", Bookman, "URW Bookman", Georgia, serif';
+  c.fillStyle = "#f7faf4"; c.fillRect(0, 0, 1600, 1130);
+  c.strokeStyle = "#cfe0d3"; c.lineWidth = 1.5;
+  for (let anel = 0; anel < 18; anel++) {
+    c.beginPath();
+    for (let i = 0; i <= 900; i++) {
+      const a = i / 900 * Math.PI * 2, r = 250 + anel * 14 + 60 * Math.sin(a * 12 + anel * .3);
+      c.lineTo(800 + Math.cos(a) * r * 1.35, 565 + Math.sin(a) * r);
+    }
+    c.stroke();
+  }
+  c.strokeStyle = "#084835"; c.lineWidth = 10; c.strokeRect(40, 40, 1520, 1050);
+  c.lineWidth = 3; c.strokeRect(60, 60, 1480, 1010);
+  const escreve = (t, y, fonte, cor = "#14322b") => { c.font = `${fonte} ${serifa}`; c.fillStyle = cor; c.fillText(t, 800, y); };
+  c.textAlign = "center";
+  escreve("Instituto Brasileiro de Chatometria", 165, "38px", "#0d6b4f");
+  escreve("Certificado de Chatice", 270, "bold 84px");
+  escreve("Certificamos, após rigorosa investigação, que", 365, "34px");
+  escreve("LUIZ", 500, "bold 130px");
+  escreve("é, para todos os efeitos legais,", 575, "34px");
+  c.save(); c.translate(800, 735); c.rotate(-.07);
+  c.strokeStyle = "#b3202c"; c.lineWidth = 9; c.strokeRect(-360, -108, 720, 216);
+  c.lineWidth = 3; c.strokeRect(-344, -92, 688, 184);
+  c.fillStyle = "#b3202c"; c.font = `bold 180px ${serifa}`; c.fillText("CHATO", 0, 63);
+  c.restore();
+  escreve(GRAUS[Math.min(estado.recursos, GRAUS.length - 1)], 930, "italic 36px");
+  escreve(`Índice ${$("fIndice").textContent}. Processo ${$("numero").textContent}, ${$("data").textContent}.`, 1000, "28px", "#4a655c");
+  return cv;
+}
+$("baixar").onclick = () => desenhaCertificado().toBlob(blob => {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "certificado-luiz-chato.png";
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+});
+
+/* ============ PARTIDA ============ */
+$("abrir").onclick = () => { Som.clique(); mostraPergunta(); vaiPara(1); };
+function inicia() {
+  window.speechSynthesis?.cancel();
+  zeraEstado();
+  const hoje = new Date();
+  $("numero").textContent = `${inteiro(1000, 9999)}/${hoje.getFullYear()}`;
+  $("data").textContent = hoje.toLocaleDateString("pt-BR");
+  vaiPara(0);
+}
+desenhaGuilhoche();
+inicia();
+</script>
+</body>
+</html>
